@@ -1,0 +1,229 @@
+<title>Frontier Builders Pilot</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a research report read by colleagues and funders
+   IDEA an annual-report results section: finding first, one dominant chart, tidy tables
+   PICTURE dumbbell of builder ratios per country, first vs senior author, against a parity line
+   COLOUR white / black / vermilion as the senior-author mark; night on warm black
+   TYPE Sofia Sans Condensed 800 display + Instrument Sans text
+   LAYOUT laptop: title and finding left, four figures right, chart full width below; phone: stacked, chart rows full width */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#120d0b);--ink:light-dark(#111111,#f3ece8);--mute:light-dark(#5d5d5d,#b3a8a2);--rule:light-dark(#e4e4e4,#33292540);--line:light-dark(#d8d8d8,#3a302b);--soft:light-dark(#f6f4f3,#1c1512);--ver:light-dark(#e63e12,#ff6a3d);--ver-soft:light-dark(#ffe3da,#3a1a10);--grey:light-dark(#8f8f8f,#8d827c);--warn:light-dark(#fff4d6,#2e2410)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.notice{background:var(--warn);font-size:14px;padding-block:10px}
+.notice b{font-weight:600}
+h1,h2{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;letter-spacing:-.02em;margin:0}
+h1{font-size:clamp(34px,5vw,52px);max-width:16ch}
+h2{font-size:clamp(26px,3.2vw,34px);max-width:28ch;margin-bottom:14px}
+h3{font-size:17px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+.top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:end}
+.lede{font-size:18px;margin-top:16px;max-width:52ch}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px}
+.fig-n{font-family:"Sofia Sans Condensed",sans-serif;font-weight:800;font-size:clamp(34px,4vw,46px);line-height:1;white-space:nowrap}
+.fig-n.v{color:var(--ver)}
+.fig-l{font-size:14px;color:var(--mute);margin-top:4px}
+.chart{margin-top:36px;border-top:2px solid var(--ink);padding-top:14px}
+.chart-h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;align-items:baseline;margin-bottom:10px}
+.key{display:flex;gap:18px;font-size:14px;color:var(--mute);flex-wrap:wrap}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:-1px;margin-right:6px}
+.drow{display:grid;grid-template-columns:120px minmax(0,1fr) 112px;gap:12px;align-items:center;min-height:44px;border-bottom:1px solid var(--rule)}
+.drow .nm{font-weight:600;font-size:15px}
+.drow .nm small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.track{position:relative;height:30px}
+.par{position:absolute;top:-6px;bottom:-6px;width:0;border-left:1.5px dashed var(--ink)}
+.bar{position:absolute;top:13px;height:4px;background:var(--line);border-radius:2px}
+.pt{position:absolute;top:7px;width:16px;height:16px;margin-left:-8px;border-radius:50%;border:2px solid var(--bg)}
+.pt.f{background:var(--grey)}
+.pt.l{background:var(--ver)}
+.vals{font-size:14px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.vals b{color:var(--ver);font-weight:600}
+.axis{display:grid;grid-template-columns:120px minmax(0,1fr) 112px;gap:12px}
+.ticks{position:relative;height:22px;font-size:13px;color:var(--mute)}
+.ticks span{position:absolute;transform:translateX(-50%);top:4px}
+.note{font-size:13px;color:var(--mute);margin-top:10px;max-width:none}
+.sec{border-top:1px solid var(--line)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}
+th{font-weight:600;text-align:right;font-size:13px;color:var(--mute);padding:8px 8px;border-bottom:1.5px solid var(--ink);vertical-align:bottom}
+td{text-align:right;padding:8px 8px;border-bottom:1px solid var(--rule);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+td.lo{color:var(--ver);font-weight:600}
+tr.flag td:first-child::after{content:" ⚠";color:var(--ver)}
+.urow{display:grid;grid-template-columns:110px minmax(0,1fr) 52px;gap:10px;align-items:center;height:34px;font-size:15px}
+.utrack{position:relative;height:16px;background:var(--soft);border-radius:2px}
+.ubar{position:absolute;left:0;top:0;bottom:0;background:var(--grey);border-radius:2px}
+.ubar.over{background:var(--ver)}
+.ulim{position:absolute;top:-6px;bottom:-6px;border-left:1.5px dashed var(--ink)}
+.uval{text-align:right;font-variant-numeric:tabular-nums}
+.sc{position:relative;height:360px}
+.sc svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.sc text{font-size:13px;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.sc .ax{fill:var(--mute)}
+.dec{display:grid;grid-template-columns:110px minmax(0,1fr) 64px;gap:10px;align-items:center;height:36px;font-size:15px}
+.dtrack{position:relative;height:16px}
+.dzero{position:absolute;top:-6px;bottom:-6px;border-left:1.5px solid var(--ink)}
+.dseg{position:absolute;top:0;height:16px}
+.dseg.p{background:var(--grey)}
+.dseg.a{background:var(--ver)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.card{border-top:2px solid var(--ink);padding-top:12px}
+.card ul,.card ol{margin:0;padding-left:20px}
+.card li{margin-bottom:6px}
+.status td:last-child,.status th:last-child{text-align:left;white-space:normal}
+.status td:first-child{white-space:normal;font-weight:600}
+footer{font-size:13px;color:var(--mute)}
+footer p{max-width:none}
+@media(max-width:860px){.top,.two,.grid3{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.drow,.axis{grid-template-columns:84px minmax(0,1fr) 84px;gap:8px}.drow .nm{font-size:14px}.vals{font-size:13px}table{font-size:13px}th,td{padding:6px 4px}.urow,.dec{grid-template-columns:90px minmax(0,1fr) 52px}}
+</style>
+
+<div class="band notice"><div class="wrap"><b>Provisional pilot results.</b> Gender is inferred from first names and binary: it records how a name is usually gendered, not how a person identifies. It has not yet been hand-validated, and the analysis plan has not yet been pre-registered.</div></div>
+
+<section class="band">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>Women lose ground at the senior step in all seven countries</h1>
+        <p class="lede">Across 839,877 science and engineering papers from 2010 to 2025, women's share of last (senior) authorship is below their share of all authorship everywhere. First authorship does not fall, except in Ghana and Nigeria, and how many women publish predicts how many lead.</p>
+      </div>
+      <div class="figs">
+        <div><div class="fig-n">839,877</div><div class="fig-l">papers, 7 countries, 15 fields</div></div>
+        <div><div class="fig-n">4.56m</div><div class="fig-l">author-paper rows</div></div>
+        <div><div class="fig-n v">0.85</div><div class="fig-l">adjusted odds of senior authorship for women, five African countries (95% CI 0.84 to 0.87)</div></div>
+        <div><div class="fig-n">r = 0.96</div><div class="fig-l">participation vs senior-author share, 83 country × field cells</div></div>
+      </div>
+    </div>
+
+    <div class="chart">
+      <div class="chart-h">
+        <h3>Builder ratio: women's share in the role ÷ women's share of all authors</h3>
+        <div class="key"><span><i class="dot" style="background:var(--grey)"></i>First author</span><span><i class="dot" style="background:var(--ver)"></i>Last (senior) author</span><span>Dashed line = parity with presence</span></div>
+      </div>
+      <div id="dumb"></div>
+      <div class="axis"><div></div><div class="ticks" id="ticks"></div><div></div></div>
+      <p class="note">All fields, 2010–2025. Position steps exclude country × field cells whose author lists are alphabetical (for example computer science in Chile, Portugal and South Africa). Nigeria ⚠: 38% of local authors could not be assigned a gender.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band sec">
+  <div class="wrap two">
+    <div>
+      <h2>Q1: The fall comes at the senior step, not the first</h2>
+      <p>Women are over-represented as first authors in Kenya, South Africa, Portugal and Chile, which is the familiar clustering in junior lead-author roles. The hypothesis that share "declines at each step" is therefore only partly supported. The decline is at the last- and corresponding-author steps.</p>
+      <p>Ghana is the one country with a clean fall at every step, and it has the lowest participation. Among Ghana-based authors only, the shares are 17.0%, 16.7%, 15.4% and 13.2%.</p>
+      <p>Adjusted for field, year, team size, a career-age proxy and institution, women's odds of being senior author range from 0.72 (Chile) to 0.94 (Ghana). Every one is below 1 at p &lt; 0.01.</p>
+    </div>
+    <div class="scroll">
+      <table id="q1"><thead><tr><th>Women's share</th><th>All authors</th><th>First</th><th>Last (senior)</th><th>Corres&shy;ponding</th><th>Senior odds ratio</th></tr></thead><tbody></tbody></table>
+      <p class="note">Red = below the share of all authors. 95% intervals are under ±1 point, except Rwanda (about ±1.7).</p>
+    </div>
+  </div>
+</section>
+
+<section class="band sec">
+  <div class="wrap two">
+    <div>
+      <h2>Q2: Frontier papers show a modest extra gap, concentrated in the top decile</h2>
+      <p>Here "frontier" means the top 10% of papers by citation percentile within field and year. Among authors based in each country, women hold fewer first-author positions on frontier papers in 6 of 7 countries and fewer senior positions in 5 of 7. The gaps are mostly 2 to 7 points.</p>
+      <p>Across deciles 1 to 9 the shares are flat; the drop appears only in the top decile. Citation rank reflects visibility as well as novelty, so a novelty score is still needed before Q2 can be answered as posed. The second definition, papers in leading venues, is unreliable for the African countries because their local counts are tiny.</p>
+    </div>
+    <div class="scroll">
+      <table id="q2"><thead><tr><th>Local authors</th><th>First, outside</th><th>First, frontier</th><th>Last, outside</th><th>Last, frontier</th></tr></thead><tbody></tbody></table>
+    </div>
+  </div>
+</section>
+
+<section class="band sec">
+  <div class="wrap">
+    <h2>Q4: Participation does predict builder share, but with a persistent discount</h2>
+    <p>This result cuts against the hypothesis, and the study guide asks for it to be reported with equal weight. Where women are a larger share of authors, they are a larger share of senior authors, at about 0.84 points per point (r = 0.96 across 83 cells). Part of that correlation is built in, because both shares rest on the same name coding.</p>
+    <p>Against UNESCO's independent researcher counts the link is weaker: r = 0.59 for senior authors across 7 countries, and no significant within-country slope. Kenya and South Africa report 45 to 48% women researchers, but women are only 23 to 25% of their senior authors.</p>
+    <div class="two" style="margin-top:22px">
+      <div>
+        <h3>UNESCO share of women researchers vs share of local senior authors</h3>
+        <div class="sc" id="sc"></div>
+        <p class="note">Senior-author share pooled 2015–2025. Dashed line = equal shares.</p>
+      </div>
+      <div>
+        <h3>Change in women's first-author share, 2010–12 to 2023–25 (points)</h3>
+        <div class="key" style="margin:6px 0 10px"><span><i class="dot" style="background:var(--grey);border-radius:2px"></i>From more participation</span><span><i class="dot" style="background:var(--ver);border-radius:2px"></i>From better access to lead roles</span></div>
+        <div id="dec"></div>
+        <p class="note">Growth came almost entirely from participation. In Portugal, participation rose while access fell. Rwanda is omitted because its 2010–12 sample is too small.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec">
+  <div class="wrap two">
+    <div>
+      <h2>Nigeria, Rwanda and South Africa fail the 20% unknown-gender limit</h2>
+      <p>WGND, the name dictionary, has country-specific entries for only about 1,500 names in each African study country, so most assignments rely on its broader files. Nigerian results are flagged as unreliable: 15% of Nigerian authors appear with initials only, and many Yoruba, Igbo and Hausa names are missing or unisex.</p>
+      <p>If every unknown were a woman, Nigeria's share of women among all authors would be 52%; if every unknown were a man, it would be 15%. A hand-check of 300 names per African country is the gate before any confirmatory run.</p>
+    </div>
+    <div>
+      <h3>Local authors coded "unknown"</h3>
+      <div id="unk" style="margin-top:10px"></div>
+      <p class="note">Dashed line = the guide's 20% limit.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band sec">
+  <div class="wrap">
+    <h2>What this pilot covers, and what comes next</h2>
+    <div class="scroll" style="margin-bottom:28px">
+      <table class="status"><thead><tr><th>Workstream</th><th>Status</th></tr></thead><tbody>
+        <tr><td>A Authorship gradient</td><td>Done for Ghana, Nigeria, Kenya, Rwanda, South Africa, Portugal and Chile</td></tr>
+        <tr><td>B Frontier work</td><td>Done with a citation-percentile proxy and a Nature Index + CORE A* venue list; no novelty score yet</td></tr>
+        <tr><td>C Inventors</td><td>Blocked: PatentsView needs a USPTO Open Data Portal API key</td></tr>
+        <tr><td>D AI authorship</td><td>Light version only. No consistent AI penalty relative to the rest of computer science</td></tr>
+        <tr><td>E Participation baselines</td><td>Done; Kenya and Nigeria have no STEM-graduate series</td></tr>
+        <tr><td>F–K Founders, AI leaders, agenda-setters, indicator audit, survey, programme records</td><td>Coding templates and codebook ready; need coders, ethics approval and fieldwork. Q3, Q5, Q6 and Q7 wait on these</td></tr>
+      </tbody></table>
+    </div>
+    <div class="grid3">
+      <div class="card"><h3>Next steps</h3><ol><li>Hand-check 300 names per African country; stop and revise if accuracy for women is below about 90%.</li><li>Deposit the pre-registration, then re-run as the confirmatory analysis.</li><li>Get a USPTO key and Lens.org access for patents.</li><li>Code Ghana's funded startups and the African indicator audit with two coders.</li></ol></div>
+      <div class="card"><h3>Limits to state</h3><ul><li>Gender is inferred and binary; error rates are unknown and likely higher for African names.</li><li>Author position is a proxy for leadership.</li><li>Publications under-count African technical building.</li><li>Citation rank is not novelty.</li><li>Description is not cause.</li></ul></div>
+      <div class="card"><h3>Method in brief</h3><ul><li>OpenAlex, 2010–2025: articles and conference papers in the physical, engineering, computing and life sciences.</li><li>Papers with 100+ authors excluded.</li><li>Gender from WGND 2.0, threshold 0.90.</li><li>Shares among authors of known gender, with Wilson intervals; cells under 30 people not interpreted.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<footer class="band sec"><div class="wrap"><p>Frontier builders study, pilot analysis, 30 November 2026. Sources: OpenAlex (extracted 30 Nov 2026), World Gender Name Dictionary 2.0, UNESCO Institute for Statistics, World Bank, Nature Index journal list, CORE 2023. Full tables, scripts, codebook and decisions log are in the project's <code>frontier-builders/</code> folder.</p></div></footer>
+
+<script>
+{
+const C=[
+ {c:"Ghana",all:22.0,f:19.6,l:18.0,co:16.9,rf:.89,rl:.82,or:.94},
+ {c:"Nigeria",all:24.4,f:23.2,l:22.5,co:20.5,rf:.95,rl:.92,or:.93,flag:1},
+ {c:"Kenya",all:30.1,f:33.6,l:23.7,co:29.8,rf:1.12,rl:.79,or:.80},
+ {c:"Rwanda",all:28.3,f:27.7,l:23.4,co:24.5,rf:.98,rl:.83,or:.84},
+ {c:"South Africa",all:29.0,f:33.6,l:24.3,co:27.5,rf:1.16,rl:.84,or:.80},
+ {c:"Portugal",all:36.5,f:44.7,l:33.2,co:38.3,rf:1.22,rl:.91,or:.76,cmp:1},
+ {c:"Chile",all:26.9,f:35.0,l:25.0,co:23.8,rf:1.30,rl:.93,or:.72,cmp:1}];
+const lo=.7,hi=1.4,x=v=>((v-lo)/(hi-lo)*100).toFixed(2)+"%";
+document.getElementById("dumb").innerHTML=C.map(r=>{const a=Math.min(r.rf,r.rl),b=Math.max(r.rf,r.rl);return `<div class="drow"><div class="nm">${r.c}${r.flag?" ⚠":""}${r.cmp?"<small>comparator</small>":""}</div><div class="track"><div class="par" style="left:${x(1)}"></div><div class="bar" style="left:${x(a)};width:calc(${x(b)} - ${x(a)})"></div><div class="pt f" style="left:${x(r.rf)}" title="First author ${r.rf.toFixed(2)}"></div><div class="pt l" style="left:${x(r.rl)}" title="Last author ${r.rl.toFixed(2)}"></div></div><div class="vals">${r.rf.toFixed(2)} → <b>${r.rl.toFixed(2)}</b></div></div>`}).join("");
+document.getElementById("ticks").innerHTML=[.7,.8,.9,1,1.1,1.2,1.3,1.4].map(t=>`<span style="left:${x(t)}">${t.toFixed(1)}</span>`).join("");
+document.querySelector("#q1 tbody").innerHTML=C.map(r=>`<tr class="${r.flag?"flag":""}"><td>${r.c}</td><td>${r.all.toFixed(1)}%</td>${[r.f,r.l,r.co].map(v=>`<td class="${v<r.all?"lo":""}">${v.toFixed(1)}%</td>`).join("")}<td>${r.or.toFixed(2)}</td></tr>`).join("");
+const Q2=[["Ghana",16.9,13.7,15.4,15.7],["Nigeria",23.2,20.8,23.4,21.6,1],["Kenya",32.7,25.8,23.1,23.0],["Rwanda",23.8,22.5,20.0,17.9],["South Africa",33.8,30.2,25.0,21.5],["Portugal",47.4,45.0,36.6,32.6],["Chile",33.8,34.2,24.9,22.7]];
+document.querySelector("#q2 tbody").innerHTML=Q2.map(r=>`<tr class="${r[5]?"flag":""}"><td>${r[0]}</td><td>${r[1].toFixed(1)}%</td><td class="${r[2]<r[1]?"lo":""}">${r[2].toFixed(1)}%</td><td>${r[3].toFixed(1)}%</td><td class="${r[4]<r[3]?"lo":""}">${r[4].toFixed(1)}%</td></tr>`).join("");
+const U=[["Ghana",13.2],["Nigeria",38.2],["Kenya",19.2],["Rwanda",27.0],["South Africa",27.1],["Portugal",10.2],["Chile",11.7]],um=40;
+document.getElementById("unk").innerHTML=U.map(([c,v])=>`<div class="urow"><div>${c}</div><div class="utrack"><div class="ubar ${v>20?"over":""}" style="width:${v/um*100}%"></div><div class="ulim" style="left:${20/um*100}%"></div></div><div class="uval">${v.toFixed(0)}%</div></div>`).join("");
+const D=[["Kenya",6.05,1.20],["South Africa",4.06,.18],["Chile",3.48,.35],["Nigeria",4.43,-.74],["Ghana",2.38,.23],["Portugal",4.51,-4.59]],dl=-5,dh=8,dx=v=>(v-dl)/(dh-dl)*100;
+document.getElementById("dec").innerHTML=D.map(([c,p,a])=>{let s=`<div class="dzero" style="left:${dx(0)}%"></div><div class="dseg p" style="left:${dx(0)}%;width:${dx(p)-dx(0)}%"></div>`;s+=a>=0?`<div class="dseg a" style="left:${dx(p)}%;width:${dx(p+a)-dx(p)}%"></div>`:`<div class="dseg a" style="left:${dx(a)}%;width:${dx(0)-dx(a)}%"></div>`;const t=p+a;return `<div class="dec"><div>${c}</div><div class="dtrack">${s}</div><div class="uval">${t>0?"+":""}${t.toFixed(1)}</div></div>`}).join("");
+const S=[["Ghana",26.1,14.8],["Nigeria",30.6,23.1],["Kenya",44.5,23.3],["Rwanda",26.2,22.1],["South Africa",47.6,25.3],["Portugal",42.7,37.1],["Chile",34.1,25.1]];
+const sc=document.getElementById("sc");
+const draw=()=>{const W=sc.clientWidth,H=sc.clientHeight,m={l:44,r:18,t:10,b:40},a=10,b=55;const px=v=>m.l+(v-a)/(b-a)*(W-m.l-m.r),py=v=>H-m.b-(v-a)/(b-a)*(H-m.t-m.b);let g="";for(let t=10;t<=50;t+=10){g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${py(t)}" y2="${py(t)}" stroke="var(--rule)"/><text class="ax" x="${m.l-8}" y="${py(t)+4}" text-anchor="end">${t}%</text><text class="ax" x="${px(t)}" y="${H-m.b+20}" text-anchor="middle">${t}%</text>`}g+=`<line x1="${px(a)}" y1="${py(a)}" x2="${px(b)}" y2="${py(b)}" stroke="var(--ink)" stroke-dasharray="4 4" stroke-width="1.2"/>`;const off={"Kenya":[-8,16,"end"],"South Africa":[-6,-12,"end"],"Nigeria":[8,20,"start"],"Rwanda":[-10,18,"end"],"Chile":[0,-13,"middle"],"Portugal":[10,4,"start"],"Ghana":[10,5,"start"]};S.forEach(([c,u,s])=>{const o=off[c];g+=`<circle cx="${px(u)}" cy="${py(s)}" r="7" fill="${u>40&&s<30?"var(--ver)":"var(--grey)"}" stroke="var(--bg)" stroke-width="2"/><text x="${px(u)+o[0]}" y="${py(s)+o[1]}" text-anchor="${o[2]}">${c}</text>`});g+=`<text class="ax" x="${W-m.r}" y="${H-4}" text-anchor="end">Women's share of researchers (UNESCO, latest)</text>`;sc.innerHTML=`<svg viewBox="0 0 ${W} ${H}">${g}</svg>`};
+const ro=new ResizeObserver(draw);ro.observe(sc);
+}
+</script>
