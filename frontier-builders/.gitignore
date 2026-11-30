@@ -1,0 +1,8 @@
+# raw downloads (large; hold author first names) - regenerate with scripts 01-04
+raw/
+# hand-coding sheets that hold names of real people
+coded/gender_validation_*.csv
+# author-level analysis file (identifiers only, but large) - regenerate with 02 and 05
+clean/authorships.parquet
+clean/gender_lookup.parquet
+__pycache__/
