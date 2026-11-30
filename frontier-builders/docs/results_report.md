@@ -222,6 +222,36 @@ GitHub, OpenStreetMap and BII could not be used from this session (D-031, D-035)
 3. **Coverage follows Overture.** South Africa makes up 28% of the 20,000, and small countries are thin. Map-listed firms skew towards those with a public, physical presence.
 4. **One coder.** All precision coding is by Claude; a second human coder should recode a sample.
 
+## 7d. Ghana web-search enrichment: pilot (100 firms)
+
+Protocol: `websearch_pilot_protocol.md`. Random sample of 100 firms from the Ghana list (seed 31), researched in four parallel batches. Results: `coded/websearch_pilot/results.csv`. Yield: `outputs/tables/websearch_pilot_yield.csv`. Spot-check: `outputs/tables/websearch_pilot_spotcheck.csv`.
+
+| Measure | Result |
+|---|---|
+| Firm found on the web | 55 of 100. The other 45 have no web trace beyond the map listing |
+| What the firm does, from a source | 55 |
+| STEM classification settled | 49: 41 yes, 8 no (retailers, a fuel marketer, a pharma wholesaler, an association, a trainer). Among confirmed firms, 41 of 49 = 84% are STEM firms |
+| Funders found | 5. None were in the frame before, but the yield is very low |
+| Dated status evidence | 47 |
+| Status | 43 active or likely active, 7 closed or likely closed, 50 unknown |
+| Founding year | 17 |
+| Cost | 1.7 searches and 1.3 pages read per firm, plus failed fetches. About 7 minutes per 25 firms per researcher |
+| Projection for all 1,004 | About 1,750 searches and 1,300 page reads; about 75 minutes with four researchers in parallel |
+
+**Status before versus after.**
+- Of the 47 sampled firms the frame called "active (evidence)", 32 were confirmed active or likely active, 2 look closed, and 13 stayed unknown.
+- Of the 50 "unknown" firms, 11 became active, 3 likely closed, and 36 stayed unknown.
+
+**Evidence checks.**
+- No row cites an excluded source.
+- A second-reader check of 20 cited URLs found the firm on 14 pages. The other 6 are technical: a blocked page, regulator PDFs and an FDA register list that a simple text match can't read, a malformed URL, and a spacing variant of a name. No fabricated evidence was found.
+
+**Reading.**
+- Web search is worth it for **classification and status**: it settles what a firm does for most firms that have any web presence, and gives dated status evidence for about half.
+- It is **not** an efficient way to find **funders**: 5 in 100, because most of these firms are small, unfunded service firms.
+- Nearly half the Ghana list has no web footprint. These firms should be flagged as low-evidence rather than dropped, since a map listing is still evidence of a place of business.
+- The four researchers treated website copyright years differently. One coded them "likely active"; the others did not. A full run needs that rule fixed in advance: copyright year alone = "likely active", and never "active".
+
 ## 8. Limits to state (guide Section 11, plus this pilot)
 
 - Gender is inferred and binary. Error rates are unknown until validation and are likely higher for African names. Nigeria fails the 20% coverage rule.
