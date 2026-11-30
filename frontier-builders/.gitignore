@@ -6,3 +6,4 @@ coded/gender_validation_*.csv
 clean/authorships.parquet
 clean/gender_lookup.parquet
 __pycache__/
+coded/I_candidates/
