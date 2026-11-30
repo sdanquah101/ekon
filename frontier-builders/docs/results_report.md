@@ -180,6 +180,48 @@ Protocol: `startup_list_protocol.md`. Lists: `coded/F_firms_ghana.csv` and `code
 - **Africa-wide:** Nigeria 34, Egypt 30, South Africa 29, Kenya 16, DR Congo 3, and 21 rounds in 11 other countries. Collection had to stop at July 2024 because the source began refusing requests (D-026). The planned 2024-2026 window is therefore not covered, and all rows are coded from headlines.
 - **Coverage:** a single news source misses rounds. Request access to Africa: The Big Deal's database, as the guide suggests (F7), to measure coverage and extend the period.
 
+## 7c. STEM firm frame: Ghana (1,004 firms) and Africa-wide (20,000 firms)
+
+At the user's request (D-028), Workstream F was widened from funded startups to all firms in the STEM space, with their funders where public and whether they still operate. Protocol: `stem_firm_frame_protocol.md`. Decisions: D-028 to D-041.
+
+**Files**
+- `coded/stem_firms_ghana.csv`: every Ghanaian firm in the frame (1,004).
+- `coded/stem_firms_africa_20k.csv`: the 20,000 African firms with the strongest evidence, from a frame of 46,439 firms in 56 countries and territories.
+- `coded/stem_firm_funders.csv`: one row per firm and named funder.
+- Precision checks: `coded/stem_frame_qa_round*.csv` and `outputs/tables/stem_frame_precision.csv`.
+- No founder, employee, email or phone data is held.
+
+**Sources**
+- Overture Maps places, open licence. This is the main source.
+- Wikidata, CC0.
+- Ghana's telecoms regulator (NCA) registers: authorised internet providers Q2 2025, with operating status, and value-added service providers 2016-17.
+- Disrupt Africa headlines, 2021 – Jul 2024.
+- The Ghana funded-startup list.
+- IFC project disclosures, CC BY 4.0.
+- Proparco open data.
+
+GitHub, OpenStreetMap and BII could not be used from this session (D-031, D-035).
+
+| | Ghana | Africa-wide 20,000 |
+|---|---|---|
+| Firms | 1,004 | 20,000 (top countries: ZA 5,666, NG 2,849, EG 2,348, KE 1,508, MA 767, ZW 750, TN 747, GH 713) |
+| Largest sectors | software/IT 350, engineering 138, telecoms 147, hardware 76, energy 69, labs 58 | software/IT 5,259, engineering 3,174, technical manufacturing 3,009, energy 2,039, hardware 1,752, telecoms 1,719 |
+| Status: active (evidence) | 482 | 13,645 |
+| Status: folded | 0 | 19 |
+| Status: not operating (regulator) | 34 | 34 |
+| Status: unknown | 488 | 6,302 |
+| Website dead or parked (in "unknown"; possible closure) | 143 | 4,466 |
+| Any funding record | 71 | 890 |
+| Named funder | 13 | 291 |
+
+**Precision.** An independent hand check of 120 firms puts precision at about 80% (95% CI 69-87%) among firms whose status as a STEM firm could be judged. About a third of sampled firms could not be judged from name, category and website alone; these are mostly small IT and engineering outfits. Two earlier rounds (200 firms each) found the systematic errors that were fixed (D-039, D-040). Before founder coding, the "unclear" firms need a quick human check of each firm's website.
+
+**Limits**
+1. **Funders are known for few firms.** The open sources name funders for 291 of the 20,000, mostly IFC and Proparco, which back larger firms. Startup investors appear only where a 2021-24 headline named them. "No funding record" means none was found in these sources, not that the firm is unfunded. Access to Africa: The Big Deal or Briter data would change this most.
+2. **Status is mostly a website signal.** "Active" means the website answered on 30 Nov 2026, Overture's source marks the firm open, or the regulator lists it as operational. "Folded" needs a reported closure or a Wikidata dissolution date. A dead website is recorded as weak evidence, not as closure.
+3. **Coverage follows Overture.** South Africa makes up 28% of the 20,000, and small countries are thin. Map-listed firms skew towards those with a public, physical presence.
+4. **One coder.** All precision coding is by Claude; a second human coder should recode a sample.
+
 ## 8. Limits to state (guide Section 11, plus this pilot)
 
 - Gender is inferred and binary. Error rates are unknown until validation and are likely higher for African names. Nigeria fails the 20% coverage rule.

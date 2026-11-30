@@ -53,3 +53,24 @@ Not used: BII investment database (HTTP 403 to this client); Crunchbase, F6S, An
    - **Ghana:** every Ghanaian firm in the frame (target ≥ 1,000).
    - **Africa-wide:** the 20,000 firms with the strongest evidence. The score adds points for each source confirming the firm, a website, Overture confidence, a funding record and active status. Every non-Overture firm is included before Overture-only firms are ranked. Country composition is reported.
 7. **Quality check:** a random sample of 200 curated firms is hand-coded as STEM firm yes / no / unclear from name, category, website and source. Precision is reported.
+
+## Data dictionary (curated lists)
+| Column | Meaning |
+|---|---|
+| firm_id | F… = Overture-based firm; N… = firm known only from another source |
+| firm_name, country (ISO-2; Namibia is "NA", so read CSVs with `keep_default_na=False`), locality, region | Identity and location |
+| sector | STEM sector group (category-based, name-based, or the source's own sector) |
+| category, selection_basis | Overture category; `category`, `name` (D-032) or `source list` |
+| n_locations | Overture places merged into the firm (branches) |
+| website, web_status, web_checked | Listed website and the liveness result (live, dead, parked, social, unchecked) |
+| sources, n_sources | Sources that list the firm |
+| funding_record, funders, funding_details | Any funding event found; named funders; event details with source links |
+| status, status_evidence | active (evidence), folded, not operating (regulator), unknown; and the evidence behind it |
+| register_status | NCA register entry (Ghana) |
+| inception, dissolved, wikidata_id | From Wikidata where matched |
+| clinical_lab | Diagnostic or medical lab (kept, flagged) |
+| evidence_score, in_africa_20k | Ranking score and membership of the 20,000 |
+| overture_ids, source_license | Provenance and licence of the underlying records |
+
+## Status (30 Nov 2026)
+Built: Ghana 1,004; Africa-wide 20,000 from 46,439. Precision about 80% excluding unclear (round 3). See `results_report.md` section 7c.

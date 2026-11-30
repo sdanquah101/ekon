@@ -35,6 +35,14 @@ python -I scripts/13_indicator_tabulate.py   # Q6 tables, figure 5, blind sheets
 python -I scripts/14_startup_archive.py 2021-01 2024-07 --cache-only  # Disrupt Africa headlines (fetches pages if not cached)
 python -I scripts/17_startup_screen.py       # screen headlines for funding events
 python -I scripts/18_startup_lists.py        # coded Ghana and Africa-wide firm lists
+python -I scripts/19_overture_africa.py      # STEM firm frame: Overture places for Africa
+python -I scripts/20_wikidata_firms.py       # Wikidata businesses
+python -I scripts/21_overture_stem_frame.py  # STEM filter and branch merge
+python -I scripts/23_da_events.py            # funding and closure events from cached headlines
+python -I scripts/25_ghana_registers.py      # NCA registers
+python -I scripts/24_build_frame.py          # merge, funders, status, curated lists
+python -I scripts/26_website_status.py       # website liveness, then rerun 24
+python -I scripts/27_frame_qa_sample.py draw # precision sample (QA_SEED, QA_N, QA_FILE)
 ```
 
 WGND 2.0 files come from Harvard Dataverse (doi:10.7910/DVN/MSEGSJ): `name-gender-code`, `name-gender-code_langexp`, `name-gender_nocode`, `code-langcode`, saved as CSV under `raw/wgnd/`.
@@ -52,6 +60,7 @@ WGND 2.0 files come from Harvard Dataverse (doi:10.7910/DVN/MSEGSJ): `name-gende
 | E Participation baselines | Done; large gaps for Kenya and Nigeria |
 | I Indicator audit | Coded by coder A for 32 documents; second human coder pending |
 | F step 1 Funded-startup lists | Ghana 2021-2026 and Africa-wide Jan 2023 – Jul 2024 built (firms only); founder coding not started |
+| STEM firm frame | Ghana 1,004 firms; Africa-wide 20,000 of 46,439; funders and status where public; precision about 80% (D-028 to D-041) |
 | F (steps 2-7), G, H, J, K Constructed datasets, survey, programme records | Templates and codebook only; need human coders, ethics approval and fieldwork |
 | Gender validation | Samples drawn; hand-checking not done (D-013) |
 

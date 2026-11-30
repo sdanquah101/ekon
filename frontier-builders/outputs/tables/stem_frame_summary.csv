@@ -1,24 +1,24 @@
 ,value
-funder_links,448
-distinct_funders,42
-frame_firms_africa,49430
+funder_links,300
+distinct_funders,41
+frame_firms_africa,46439
 frame_countries,56
-ghana_firms,1155
+ghana_firms,1004
 africa_20k_firms,20000
 africa_20k_countries,56
-ghana_with_funding_record,81
-ghana_with_named_funder,23
-ghana_status_active (evidence),81
+ghana_with_funding_record,71
+ghana_with_named_funder,13
+ghana_status_active (evidence),482
 ghana_status_folded,0
 ghana_status_not operating (regulator),34
-ghana_status_unknown,1040
-ghana_with_website,670
-ghana_multi_source,25
-africa20k_with_funding_record,1039
-africa20k_with_named_funder,438
-africa20k_status_active (evidence),1655
-africa20k_status_folded,11
+ghana_status_unknown,488
+ghana_with_website,637
+ghana_multi_source,22
+africa20k_with_funding_record,890
+africa20k_with_named_funder,291
+africa20k_status_active (evidence),13645
+africa20k_status_folded,19
 africa20k_status_not operating (regulator),34
-africa20k_status_unknown,18300
-africa20k_with_website,18754
-africa20k_multi_source,126
+africa20k_status_unknown,6302
+africa20k_with_website,18926
+africa20k_multi_source,179

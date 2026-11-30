@@ -105,7 +105,8 @@ da["iso"] = da.country.map(ISO)
 FIXES = {"raises after failing to": "Copia"}
 da["firm_name"] = da.firm_name.replace(FIXES).map(clean_firm)
 da["investors"] = da.investors.str.replace(r"\bPlug\b$", "Plug and Play", regex=True)
-da = da[da.iso.notna() & da.firm_name.str.len().gt(1) & ~da.firm_name.str.match(r"^\d+\s")]
+da = da[da.iso.notna() & da.firm_name.str.len().gt(1) & ~da.firm_name.str.match(r"^\d+\s")
+        & ~da.firm_name.str.contains(r",|\bstartups\b|\bfirms\b", case=False)]  # headline parse errors (D-040)
 da["investors"] = da.investors.where(da.investors.notna(), None)
 for _, r in da.iterrows():
     extra.append({"firm_name": r.firm_name, "country": r.iso, "source": "disrupt_africa", "sector": "technology startup",
@@ -124,6 +125,11 @@ for _, r in gh.iterrows():
 # Ghana NCA registers (25)
 if os.path.exists(J("clean", "ghana_registers.parquet")):
     reg = pd.read_parquet(J("clean", "ghana_registers.parquet"))
+    # the 2016-17 value-added list includes any short-code holder (banks, ministries, brands); keep tech-named ones only (D-039)
+    VAS_TECH = re.compile(r"tech|telecom|digital|mobile|solution|system|network|data|soft|\bnet|sms|\bict\b|wireless|lab|"
+                          r"media|interactive|cloud|comm|infotech|innov|web|app", re.I)
+    VAS_NOT = re.compile(r"bank|financ|insur|ministry|foundation|church|assembly|authority|council|lottery|fm\b|radio|tv\b", re.I)
+    reg = reg[reg.service.ne("value-added services") | (reg.firm_name.str.contains(VAS_TECH) & ~reg.firm_name.str.contains(VAS_NOT))]
     for _, r in reg.iterrows():
         extra.append({"firm_name": r.firm_name, "country": "GH", "source": "nca_register", "sector": f"telecoms ({r.service})",
                       "register_status": f"{r.status_text} ({r.register})"})
@@ -133,9 +139,13 @@ ifc = pd.DataFrame(json.load(open(J("raw", "funders", "ifc_projects.json"))))
 ifc["iso"] = ifc.country.map(ISO)
 ifc = ifc[ifc.iso.notna()]
 IFC_STEM = ifc.industry.isin(["Telecommunications and Technology", "Manufacturing", "Infrastructure", "Health, Education and Life Sciences"])
-IFC_NOT = re.compile(r"school|universit|college|hospital|clinic|bank|hotel|cement|education|road|port\b|airport", re.I)
+IFC_NOT = re.compile(r"school|universit|college|hospital|clinic|bank|hotel|cement|education|road|port\b|airport|financ|"
+                     r"microfin|leasing|insur|development|fund|capital|invest|glass|steel|iron|textile|food|beverage|brew|sugar|"
+                     r"flour|packag|paper|plastic", re.I)
+MFG_TECH = re.compile(r"pharma|chemi|electr|cable|technolog|engineer|power|energ|solar|telecom|digital|semicond|medic|lab", re.I)
 for _, r in ifc.iterrows():
-    stem = bool(IFC_STEM.loc[_]) and not IFC_NOT.search(str(r.company_name))
+    stem = bool(IFC_STEM.loc[_]) and not IFC_NOT.search(str(r.company_name)) and \
+        (r.industry != "Manufacturing" or bool(MFG_TECH.search(str(r.company_name))))
     extra.append({"firm_name": r.company_name, "country": r.iso, "source": "ifc" if stem else "ifc_funder_only",
                   "sector": f"per IFC: {r.industry}", "funding_event": True, "funders": "IFC",
                   "funding_detail": f"{str(r.ifc_approval_date)[:11]}: IFC {r.product_line or ''} "
@@ -154,10 +164,12 @@ if os.path.exists(J("raw", "funders", "proparco_projects.json")):
     pp["iso"] = pp.pays_de_realisation.map(FR)
     pp = pp[pp.iso.notna() & pp.nom_du_client.notna()]
     PP_STEM = re.compile(r"energ|t[ée]l[ée]com|num[ée]rique|digital|industrie|sant[ée]", re.I)
-    PP_NOT = re.compile(r"h[oô]pital|clinique|clinic|hospital|[ée]cole|universit|banque|bank|fonds|fund", re.I)
+    PP_NOT = re.compile(r"h[oô]pital|clinique|clinic|hospital|[ée]cole|universit|banque|bank|fonds|fund|financ|microfin|"
+                        r"development|d[ée]veloppement|leasing|assur|insur|capital|invest", re.I)
     for _, r in pp.iterrows():
         sec = str(r.secteur_s_concerne_s_par_le_projet)
-        stem = bool(PP_STEM.search(sec)) and not PP_NOT.search(str(r.nom_du_client))
+        stem = bool(PP_STEM.search(sec)) and not PP_NOT.search(str(r.nom_du_client)) and \
+            ("ndustrie" not in sec or bool(MFG_TECH.search(str(r.nom_du_client))))
         extra.append({"firm_name": r.nom_du_client, "country": r.iso, "source": "proparco" if stem else "proparco_funder_only",
                       "sector": f"per Proparco: {sec}", "funding_event": True, "funders": "Proparco",
                       "funding_detail": f"{r.date_de_signature}: Proparco {r.type_de_financement_1 or ''} "
@@ -259,7 +271,8 @@ frame["status"], frame["status_evidence"] = status, ev
 
 # ---------------------------------------------------------------- curate
 frame["evidence_score"] = (
-    2 * (frame.n_sources - 1).clip(lower=0) + frame.website.notna() * 1 + frame.max_confidence.fillna(0.5)
+    2 * (frame.n_sources - 1).clip(lower=0) + (frame.website.notna() & frame.web_status.ne("social")) * 1
+    + frame.max_confidence.fillna(0.5)
     + frame.funding_record * 1 + frame.selection_basis.eq("category") * 1 + frame.n_locations.fillna(1).gt(1) * 0.5
     + frame.status.eq("active (evidence)") * 1 - frame.clinical_lab.fillna(False).astype(bool) * 0.5)
 frame["non_overture_evidence"] = frame.sources.str.contains("wikidata|disrupt_africa|ghana_funded_list|ifc|proparco|nca_register")

@@ -35,9 +35,10 @@ STEM = {
     "environmental_or_ecological_service": "environmental engineering", "b2b_environmental_service": "environmental engineering",
     "coworking_space": "innovation hubs",
 }
-NOT_FIRM = re.compile(r"\b(?:universit|college|school|academy|polytechnic|institute of technology|ministry|department of|government|"
-                      r"municipal|county council|district assembly|church|mosque|hospital|teaching|faculty|embassy|police|army|"
-                      r"military|prison|association|union|society|foundation|club|NGO)\b", re.I)
+NOT_FIRM = re.compile(r"\b(?:universit|college|school|academ|polytechnic|institute of technology|ministr|department of|government|"
+                      r"municipal|county council|district assembly|church|mosque|hospital|teaching|facult|embass|police|army|"
+                      r"military|prison|association|union|societ|foundation|club|NGO|GDG|developer student|community|"
+                      r"research\b[\w ]{0,30}\bcent(?:re|er)|training (?:institute|cent(?:re|er))|IPMC)\w*\b", re.I)
 GENERIC = re.compile(r"^(it|ict|engineering|engineering services?|computer|computers|software|solar|energy|laboratory|lab|"
                      r"telecom|internet|web design|pharmacy|pharmaceuticals?|electronics?|shop|office|company|services?)$", re.I)
 LEGAL = re.compile(r"\b(ltd|limited|plc|llc|inc|pty|sarl|sa|sas|gmbh|co|company|group|holdings?|enterprises?|ventures?|"
@@ -84,15 +85,30 @@ d["sector"] = d.sector.fillna("other STEM (name-based)")
 d = d[~d.name.str.contains(NOT_FIRM.pattern, flags=re.I) & ~d.name.str.strip().str.match(GENERIC) & (d.name.str.len() >= 3)]
 d = d[d.country.notna()]
 # retail, cafés and dealers are not STEM producers (D-029); public research bodies are not firms
-RETAIL = r"\b(?:pharmac(?:y|ie|ies)|chemist|drug ?store|cyber|hotspot|caf[eé]|dealership|shop|store|boutique|supermarket|mart|phone repair|repairs?)\b"
-PUBLIC = r"\b(?:CSIR|council for scientific|national|authority|agency|commission|centre national|office national|institut(?:e)?\b(?! of technology)|[eé]cole|lyc[eé]e|formation|training cent(?:er|re))\b"
+RETAIL = (r"\b(?:pharmac(?:y|ie|ies)|chemist|drug ?store|cyber|hotspot|caf[eé]|dealership|shop|store|boutique|supermarket|"
+          r"supermart|mart|mall|market|phone repair|repairs?|print(?:ing|ers?)?|copiers?|tyres?|tires?|radio|fm|timber|"
+          r"janitorial|lpg|fuel|filling station|petroleum|oil (?:and|&) gas|gas|gaz|dealers?|spares|plant hire|hire|"
+          r"advertising|pr|stationery|pet\w*|apparel|motors?|distribut\w*|security services|guarding|optometr\w*|"
+          r"detergents?|mining supplies|truck\w*|trading)s?\b")  # round-3 additions (D-041)  # round-1 QA additions (D-039)
+PUBLIC = r"\b(?:institution of|society of|NHLS|CSIR|council for scientific|national|authority|agency|commission|centre national|office national|institut(?:e)?\b(?! of technology)|[eé]cole|lyc[eé]e|formation|training cent(?:er|re))\b"
 d = d[~d.name.str.contains(RETAIL, case=False) & ~d.name.str.contains(PUBLIC, case=False)]
-d = d[(d.confidence >= 0.3) | d.website.notna()]  # drop weak records that also lack a website
+d = d[(d.confidence >= 0.3) | d.website.notna()]
+# public and academic bodies identified by their web domain (round-1 QA, D-039)
+d = d[~d.website.fillna("").str.contains(r"\.gov\b|\.gov\.|\.gouv\.|\.edu\b|\.edu\.|\.ac\.[a-z]{2}\b|\.mil\.", case=False)]  # drop weak records that also lack a website
 CLIN = r"(?:analyses? m[eé]dicales|medical lab|pathology|patholog|blood test|diagnostic|clinic|clinique|imaging|radiolog|scan)"
 d["clinical_lab"] = d.category.isin(["laboratory_testing", "diagnostic_imaging", "medical_research_institute"]) & d.name.str.contains(CLIN, case=False)
 d["name_key"] = d.name.map(norm)
 d = d[d.name_key.str.len() >= 2]
+# "<Brand> <place> Branch" listings collapse to the brand (D-041)
+br = d.name.str.contains(r"\b(?:branch|outlet|service cent(?:re|er)|office)\b", case=False)
+d.loc[br, "name_key"] = d.loc[br, "name"].map(lambda n: norm(n.split()[0]))
 
+SOCIALD = r"facebook|instagram|linkedin|twitter|x\.com|wa\.me|whatsapp|linktr|youtube|tiktok|blogspot|google|business\.site|yellowpages|hotfrog|bookipi|yolasite|wixsite"
+dom = d.website.fillna("").str.lower().str.replace(r"^https?://(www\.)?", "", regex=True).str.split("/").str[0]
+d["domain"] = dom.where(dom.ne("") & ~dom.str.contains(SOCIALD), None)
+# firms sharing a domain inherit the most common name key of that domain (branch merge, D-040)
+dk = d[d.domain.notna()].groupby(["country", "domain"]).name_key.agg(lambda x: x.mode().iloc[0])
+d["name_key"] = [dk.get((c, m), k) if m else k for c, m, k in zip(d.country, d.domain, d.name_key)]
 g = d.sort_values("confidence", ascending=False).groupby(["country", "name_key"], sort=False)
 firms = g.agg(
     name=("name", "first"), selection_basis=("selection_basis", lambda x: "category" if (x == "category").any() else "name"),

@@ -1,0 +1,10 @@
+round,list,sampled,yes,no,unclear,precision_excl_unclear,ci_low,ci_high,share_unclear
+1 (before fixes),africa20k,100,64,13,23,0.831,0.732,0.899,0.23
+1 (before fixes),ghana,100,56,17,27,0.767,0.658,0.849,0.27
+1 (before fixes),both,200,120,30,50,0.8,0.729,0.856,0.25
+2 (after round-1 fixes),africa20k,100,59,12,29,0.831,0.727,0.901,0.29
+2 (after round-1 fixes),ghana,100,55,11,34,0.833,0.726,0.904,0.34
+2 (after round-1 fixes),both,200,114,23,63,0.832,0.761,0.885,0.315
+3 (independent; reported estimate),africa20k,60,34,10,16,0.773,0.63,0.872,0.267
+3 (independent; reported estimate),ghana,60,28,6,26,0.824,0.665,0.917,0.433
+3 (independent; reported estimate),both,120,62,16,42,0.795,0.692,0.87,0.35

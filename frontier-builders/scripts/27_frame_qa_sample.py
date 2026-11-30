@@ -14,11 +14,12 @@ import numpy as np
 import pandas as pd
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-FN = os.path.join(ROOT, "coded", "stem_frame_qa_sample.csv")
+SEED = int(os.environ.get("QA_SEED", "2026"))
+FN = os.path.join(ROOT, "coded", os.environ.get("QA_FILE", "stem_frame_qa_sample.csv"))
 
 if sys.argv[1] == "draw":
-    gh = pd.read_csv(os.path.join(ROOT, "coded", "stem_firms_ghana.csv")).sample(100, random_state=2026).assign(list="ghana")
-    af = pd.read_csv(os.path.join(ROOT, "coded", "stem_firms_africa_20k.csv")).sample(100, random_state=2026).assign(list="africa20k")
+    gh = pd.read_csv(os.path.join(ROOT, "coded", "stem_firms_ghana.csv"), keep_default_na=False, dtype=str).sample(int(os.environ.get("QA_N", "100")), random_state=SEED).assign(list="ghana")
+    af = pd.read_csv(os.path.join(ROOT, "coded", "stem_firms_africa_20k.csv"), keep_default_na=False, dtype=str).sample(int(os.environ.get("QA_N", "100")), random_state=SEED).assign(list="africa20k")
     s = pd.concat([gh, af])[["list", "firm_id", "firm_name", "country", "sector", "category", "selection_basis", "website",
                              "sources", "status"]]
     s["is_stem_firm"] = ""
