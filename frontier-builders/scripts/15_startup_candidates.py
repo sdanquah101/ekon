@@ -78,14 +78,21 @@ rows = []
 for _, r in cand.iterrows():
     fn = os.path.join(RAW, hashlib.sha1(r.url.encode()).hexdigest()[:16] + ".html")
     if not os.path.exists(fn):
-        try:
-            resp = requests.get(r.url, timeout=60)
-            time.sleep(2)
-            if resp.status_code != 200:
-                continue
-            open(fn, "w", encoding="utf-8").write(resp.text)
-        except requests.RequestException:
+        resp = None
+        for attempt in range(6):
+            try:
+                resp = requests.get(r.url, timeout=60)
+                time.sleep(5)
+                if resp.status_code in (403, 429, 503):  # back off when the server asks
+                    time.sleep(30 * 2 ** attempt)
+                    continue
+                break
+            except requests.RequestException:
+                time.sleep(15)
+        if resp is None or resp.status_code != 200:
+            print("not fetched:", r.url, getattr(resp, "status_code", None), flush=True)
             continue
+        open(fn, "w", encoding="utf-8").write(resp.text)
     t = open(fn, encoding="utf-8", errors="ignore").read()
     body = t.split('class="entry-content', 1)[-1]
     paras = [html.unescape(re.sub("<[^>]+>", "", p)).strip() for p in re.findall(r"<p[^>]*>(.*?)</p>", body, re.S)]

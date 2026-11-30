@@ -19,7 +19,7 @@ import requests
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, "raw", "startups", "archive")
 os.makedirs(RAW, exist_ok=True)
-DELAY = 2.0
+DELAY = 5.0  # raised from 2 s after intermittent 403s (D-023)
 
 
 def months(a, b):
@@ -35,7 +35,7 @@ def months(a, b):
 def get(url, path):
     if os.path.exists(path):
         return open(path, encoding="utf-8", errors="ignore").read()
-    for attempt in range(4):
+    for attempt in range(6):
         try:
             r = requests.get(url, timeout=60)
             time.sleep(DELAY)
@@ -45,6 +45,8 @@ def get(url, path):
                 with open(path, "w", encoding="utf-8") as f:
                     f.write(r.text)
                 return r.text
+            if r.status_code in (403, 429, 503):  # server asks us to slow down: back off
+                time.sleep(30 * 2 ** attempt)
         except requests.RequestException:
             time.sleep(DELAY * 3)
     raise RuntimeError(f"failed {url}")
