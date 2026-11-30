@@ -15,10 +15,11 @@
 | C Inventors | — | PatentsView needs a USPTO API key (D-012) |
 | D AI authorship | Light: OpenAlex "Artificial Intelligence" subfield vs rest of computer science | Venue-based ML and African-meeting dataset (D-014) |
 | E Baselines | UNESCO UIS and World Bank series for all 7 countries | Kenya and Nigeria have no STEM-graduate series; Ghana has researcher shares for 2010 and 2015 only |
-| F-K Constructed data, survey, programme records | Codebook values and blank coding sheets (`coded/templates/`), kappa script | Need human coders, ethics approval and fieldwork |
+| I Indicator audit (Q6) | 32 documents coded by coder A (Claude): 8 continental, 18 national, 6 donor; 44 indicators and targets, 13 baseline statistics, 91 aims | Second human coder and kappa; Nigeria's STI policy and Ghana's 2024-2030 STI policy not retrievable |
+| F, G, H, J, K Constructed data, survey, programme records | Codebook values and blank coding sheets (`coded/templates/`), kappa script | Need human coders, ethics approval and fieldwork |
 | Gender validation | 300-name samples per African country drawn | Hand-checking against public self-description |
 
-So this pilot speaks to **Q1, Q2 and Q4**. Q3, Q5, Q6 and Q7 need the constructed datasets.
+So this pilot speaks to **Q1, Q2, Q4 and Q6**. Q3, Q5 and Q7 need the constructed datasets.
 
 ## 2. Data quality first
 
@@ -105,7 +106,56 @@ The guide calls this "the direct test of numbers versus impact". **The results c
 
 **Reading for the paper.** Numbers matter: where women are a larger share of authors, they are a larger share of lead and senior authors, almost one for one. This matches the systematic review's finding that builders come from the same pool. But there is a persistent discount at the senior step (about 0.8-0.9 of presence) that more numbers have not closed over 15 years. National researcher headcounts can also be well above the share of women leading publishable technical work (Kenya, South Africa). Both points should be reported, with equal weight.
 
-## 6. AI (Workstream D, light version)
+## 6. Q6: What do African policies and programmes measure?
+
+Protocol: `indicator_audit_protocol.md`. Corpus: `clean/indicator_corpus.csv`. Codes: `coded/I_indicators_coderA.csv` and `coded/I_objectives_coderA.csv`. Tables: `q6_*.csv`. Figure: `fig5_indicator_audit.png`.
+
+> **One coder so far.** Every row was coded by Claude as coder A. The guide requires a second, human coder and kappa ≥ 0.70 before these counts are final (`indicator_audit_coderB_instructions.md`). Every quote has been checked word for word against its source.
+
+The audit covers 32 documents adopted or current as of 30 November 2026:
+- **Continental (8):** African Union STI, education, gender, digital and AI strategies, and the Agenda 2063 ten-year plan.
+- **National (18):** STI, gender and AI policies of Ghana, Nigeria, Kenya, Rwanda and South Africa, plus Ghana's science-ministry plan and South Africa's DSTI performance plan.
+- **Donor (6):** results frameworks of World Bank ACE Impact (two projects), PASET-RSIF, the SGCI phase 2 logframe, and the AU-EU Innovation Agenda.
+
+| Category | Indicators and targets | Aims and actions |
+|---|---|---|
+| Presence (enrolment, share of researchers, training) | 30 | 49 |
+| Position (senior posts) | 3 | 6 |
+| Authorship (who leads or creates) | 5 | 8 |
+| Ownership (who decides) | 1 | 2 |
+| Use (access to technology) | 1 | 21 |
+| Unspecified (no role named) | 4 | 5 |
+| **Total** | **44** | **91** |
+
+**Findings**
+
+1. **The hypothesis is largely supported, but not in its strict form.** Indicators overwhelmingly count presence: 30 of 44 (68%). Position appears 3 times, all as numbers of women in senior or pre-professoriate roles.
+2. **Authorship is measured, but only in a few places.** All five authorship indicators sit in South Africa or donor research programmes:
+   - **South Africa's DSTI performance plan:** "Number of researchers awarded research grants", with a 41% women target, and "Number of black female emerging researchers awarded research grants".
+   - **South Africa's decadal plan:** "Number of technology firms owned by the youth, women and people with disabilities".
+   - **SGCI:** councils showing "increased leadership roles for women ... in research teams". Its reported progress counts councils funding projects led by women principal investigators.
+   - **PASET-RSIF:** papers with "female authors or co-authors". This counts any woman on the paper, not women lead authors.
+
+   None of the continental strategies, and none of the Ghanaian, Nigerian, Kenyan or Rwandan national documents, carries an authorship indicator. Under the guide's own test ("indicators that already measure authorship"), South Africa partly refutes the hypothesis and should be reported as the counter-example.
+3. **Ownership is essentially unmeasured.** The single ownership indicator is borderline: DSTI's 20% "black female" target for venture capital firms supported, coded ownership because those firms decide which innovations get funded. Two aims mention women in STI "decision making and planning", both in Kenya's draft STI policy, with no indicator.
+4. **Continental strategies set aims, not measures.** None of the eight AU documents has an adopted gender indicator for STI. The only two are tentative data suggestions in CESA 26-35 (tertiary enrolment by gender; maths proficiency by gender). STISA-2034 has ten gender aims, including that women should "lead scientific and technological advancements", but its implementation plan, where any indicators would sit, could not be retrieved.
+5. **Gaps and silences.** Four documents say nothing about women in STI:
+   - STISA-2024
+   - Ghana's science-ministry plan 2026-2029, which has a results framework but no gender STI item
+   - Rwanda's national AI policy
+   - South Africa's AI policy framework
+
+   Ghana's and Kenya's STI policies report baseline figures (Ghana: women are 1,452 of 5,573 public researchers; Kenya: 8% of registered engineers are women) but set no targets.
+6. **Targets, where they exist, are presence targets:**
+   - Nigeria: "50/50 ratio of female/male in STEM education by 2030"
+   - Ghana: 40% women in AI fellowships and training
+   - Nigeria: 50% women among those trained in AI skills
+   - South Africa: 50% women in research by 2030; 55% of PhD bursaries
+   - ACE Impact: pays more per woman student enrolled
+
+**Limits.** One coder; the extraction keeps text within two lines of a gender term, so items phrased without one are missed. Nigeria's STI policy and Ghana's 2024-2030 STI policy could not be read, and several files come from mirrors (`indicator_corpus.csv`). Counting statements treats a passing aim and a funded programme alike.
+
+## 7. AI (Workstream D, light version)
 
 Among local authors, women's share in AI vs other computer science (`d_ai_vs_cs_local.csv`):
 
@@ -117,7 +167,7 @@ Among local authors, women's share in AI vs other computer science (`d_ai_vs_cs_
 
 There is no consistent AI penalty relative to the rest of computer science. Position steps for AI are small, and are excluded in South Africa, Portugal and Chile where computer science author lists are alphabetical.
 
-## 7. Limits to state (guide Section 11, plus this pilot)
+## 8. Limits to state (guide Section 11, plus this pilot)
 
 - Gender is inferred and binary. Error rates are unknown until validation and are likely higher for African names. Nigeria fails the 20% coverage rule.
 - Position is a proxy for leadership. First-author conventions differ by field and country: computer science in Chile, South Africa and Portugal, and mathematics and physics in most countries, list authors alphabetically and were excluded from position steps.
@@ -127,10 +177,10 @@ There is no consistent AI penalty relative to the rest of computer science. Posi
 - OpenAlex is a live index; the extraction date is in `download_log.md`.
 - Description is not cause.
 
-## 8. Next steps, in the guide's order
+## 9. Next steps, in the guide's order
 
 1. **Hand-check the gender samples** (`coded/gender_validation_*.csv`, 300 per African country), then run `08_validation_accuracy.py`. Stop and revise if accuracy for women is below about 90%. For Nigeria, also hand-code a sample of unknowns, or use a name source built for Nigerian names.
 2. **Deposit the pre-registration**, then re-run 01-06 as the confirmatory analysis.
 3. **Get a USPTO Open Data Portal key** for Workstream C. Register on Lens.org for African patent filings.
-4. **Workstream F for Ghana and the indicator audit (I)**: templates are ready; both need two coders and kappa ≥ 0.70 (`09_kappa.py`).
+4. **Indicator audit (I):** a second coder follows `indicator_audit_coderB_instructions.md`, then compute kappa. **Workstream F for Ghana:** the template is ready, and it needs two coders and kappa ≥ 0.70.
 5. **For Q2**, add a novelty or disruption score before writing up the frontier result.

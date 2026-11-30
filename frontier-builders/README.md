@@ -29,6 +29,9 @@ python -I scripts/06b_q2_local.py           # Q2 for local authors only
 python -I scripts/07_validation_sample.py     # then hand-check coded/gender_validation_*.csv
 python -I scripts/08_validation_accuracy.py
 python -I scripts/10_figures.py
+python -I scripts/11_indicator_candidates.py  # Workstream I: candidate passages from raw/indicator_audit/docs
+python -I scripts/12_verify_quotes.py        # check coded quotes are verbatim
+python -I scripts/13_indicator_tabulate.py   # Q6 tables, figure 5, blind sheets for coder B
 ```
 
 WGND 2.0 files come from Harvard Dataverse (doi:10.7910/DVN/MSEGSJ): `name-gender-code`, `name-gender-code_langexp`, `name-gender_nocode`, `code-langcode`, saved as CSV under `raw/wgnd/`.
@@ -44,7 +47,8 @@ WGND 2.0 files come from Harvard Dataverse (doi:10.7910/DVN/MSEGSJ): `name-gende
 | C Inventors (PatentsView) | Blocked: needs a USPTO Open Data Portal API key (D-012) |
 | D AI authorship | Light version only (AI subfield vs rest of computer science) (D-014) |
 | E Participation baselines | Done; large gaps for Kenya and Nigeria |
-| F-K Constructed datasets, survey, programme records | Templates and codebook only; need human coders, ethics approval and fieldwork |
+| I Indicator audit | Coded by coder A for 32 documents; second human coder pending |
+| F, G, H, J, K Constructed datasets, survey, programme records | Templates and codebook only; need human coders, ethics approval and fieldwork |
 | Gender validation | Samples drawn; hand-checking not done (D-013) |
 
 ## Personal data

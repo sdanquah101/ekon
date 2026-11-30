@@ -92,7 +92,7 @@ footer p{max-width:none}
     <div class="top">
       <div>
         <h1>Women lose ground at the senior step in all seven countries</h1>
-        <p class="lede">Across 839,877 science and engineering papers from 2010 to 2025, women's share of last (senior) authorship is below their share of all authorship everywhere. First authorship does not fall, except in Ghana and Nigeria, and how many women publish predicts how many lead.</p>
+        <p class="lede">Across 839,877 science and engineering papers from 2010 to 2025, women's share of last (senior) authorship is below their share of all authorship everywhere. First authorship does not fall, except in Ghana and Nigeria, and how many women publish predicts how many lead. African STI policies mostly count women's presence; few measure who builds.</p>
       </div>
       <div class="figs">
         <div><div class="fig-n">839,877</div><div class="fig-l">papers, 7 countries, 15 fields</div></div>
@@ -166,6 +166,22 @@ footer p{max-width:none}
 <section class="band sec">
   <div class="wrap two">
     <div>
+      <h2>Q6: African policies count women in, and rarely measure who builds</h2>
+      <p>Gender-related STI items were coded in 32 documents: 8 African Union strategies; the STI, gender and AI policies of the five study countries; and 6 donor results frameworks. Of 44 indicators and targets, 30 count presence: enrolment, share of researchers, people trained. Position appears 3 times and authorship 5 times.</p>
+      <p>All five authorship indicators are in South Africa's plans or donor research programmes. Examples are grants awarded to women researchers (41% target) and technology firms owned by women. No AU strategy, and no Ghanaian, Nigerian, Kenyan or Rwandan policy, measures authorship or ownership. The AU strategies set aims, including that women should “lead scientific and technological advancements”, but no adopted indicators.</p>
+      <p class="note">One coder (Claude) so far; a second, human coder and kappa ≥ 0.70 are required. Every quote has been checked against its source. Nigeria's 2022 STI policy could not be retrieved.</p>
+    </div>
+    <div>
+      <h3>Gender-related STI indicators and targets, by what they measure</h3>
+      <div id="q6" style="margin-top:10px"></div>
+      <p class="note">Aims and actions (91) follow the same pattern: 49 presence, 21 use, 8 authorship, 6 position, 2 ownership.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band sec">
+  <div class="wrap two">
+    <div>
       <h2>Nigeria, Rwanda and South Africa fail the 20% unknown-gender limit</h2>
       <p>WGND, the name dictionary, has country-specific entries for only about 1,500 names in each African study country, so most assignments rely on its broader files. Nigerian results are flagged as unreliable: 15% of Nigerian authors appear with initials only, and many Yoruba, Igbo and Hausa names are missing or unisex.</p>
       <p>If every unknown were a woman, Nigeria's share of women among all authors would be 52%; if every unknown were a man, it would be 15%. A hand-check of 300 names per African country is the gate before any confirmatory run.</p>
@@ -188,7 +204,8 @@ footer p{max-width:none}
         <tr><td>C Inventors</td><td>Blocked: PatentsView needs a USPTO Open Data Portal API key</td></tr>
         <tr><td>D AI authorship</td><td>Light version only. No consistent AI penalty relative to the rest of computer science</td></tr>
         <tr><td>E Participation baselines</td><td>Done; Kenya and Nigeria have no STEM-graduate series</td></tr>
-        <tr><td>F–K Founders, AI leaders, agenda-setters, indicator audit, survey, programme records</td><td>Coding templates and codebook ready; need coders, ethics approval and fieldwork. Q3, Q5, Q6 and Q7 wait on these</td></tr>
+        <tr><td>I Indicator audit (Q6)</td><td>32 documents coded by a first coder; second human coder pending</td></tr>
+        <tr><td>F, G, H, J, K Founders, AI leaders, agenda-setters, survey, programme records</td><td>Coding templates and codebook ready; need coders, ethics approval and fieldwork. Q3, Q5 and Q7 wait on these</td></tr>
       </tbody></table>
     </div>
     <div class="grid3">
@@ -225,5 +242,7 @@ const S=[["Ghana",26.1,14.8],["Nigeria",30.6,23.1],["Kenya",44.5,23.3],["Rwanda"
 const sc=document.getElementById("sc");
 const draw=()=>{const W=sc.clientWidth,H=sc.clientHeight,m={l:44,r:18,t:10,b:40},a=10,b=55;const px=v=>m.l+(v-a)/(b-a)*(W-m.l-m.r),py=v=>H-m.b-(v-a)/(b-a)*(H-m.t-m.b);let g="";for(let t=10;t<=50;t+=10){g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${py(t)}" y2="${py(t)}" stroke="var(--rule)"/><text class="ax" x="${m.l-8}" y="${py(t)+4}" text-anchor="end">${t}%</text><text class="ax" x="${px(t)}" y="${H-m.b+20}" text-anchor="middle">${t}%</text>`}g+=`<line x1="${px(a)}" y1="${py(a)}" x2="${px(b)}" y2="${py(b)}" stroke="var(--ink)" stroke-dasharray="4 4" stroke-width="1.2"/>`;const off={"Kenya":[-8,16,"end"],"South Africa":[-6,-12,"end"],"Nigeria":[8,20,"start"],"Rwanda":[-10,18,"end"],"Chile":[0,-13,"middle"],"Portugal":[10,4,"start"],"Ghana":[10,5,"start"]};S.forEach(([c,u,s])=>{const o=off[c];g+=`<circle cx="${px(u)}" cy="${py(s)}" r="7" fill="${u>40&&s<30?"var(--ver)":"var(--grey)"}" stroke="var(--bg)" stroke-width="2"/><text x="${px(u)+o[0]}" y="${py(s)+o[1]}" text-anchor="${o[2]}">${c}</text>`});g+=`<text class="ax" x="${W-m.r}" y="${H-4}" text-anchor="end">Women's share of researchers (UNESCO, latest)</text>`;sc.innerHTML=`<svg viewBox="0 0 ${W} ${H}">${g}</svg>`};
 const ro=new ResizeObserver(draw);ro.observe(sc);
+const Q6=[["Presence",30],["Position",3],["Authorship",5],["Ownership",1],["Use",1],["Unspecified",4]];
+document.getElementById("q6").innerHTML=Q6.map(([c,v])=>`<div class="urow"><div>${c}</div><div class="utrack"><div class="ubar ${c==="Authorship"||c==="Ownership"?"over":""}" style="width:${v/30*100}%"></div></div><div class="uval">${v}</div></div>`).join("");
 }
 </script>

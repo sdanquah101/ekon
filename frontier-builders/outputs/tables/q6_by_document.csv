@@ -1,0 +1,33 @@
+document_id,level,jurisdiction,doc_type,year,status,ind_presence,ind_position,ind_authorship,ind_ownership,ind_use,ind_unspecified,base_presence,base_position,base_authorship,base_ownership,base_use,base_unspecified,aim_presence,aim_position,aim_authorship,aim_ownership,aim_use,aim_unspecified,ind_total,base_total,aim_total
+AU_stisa_2034_strategy,continental,AU,STI strategy,2025,adopted,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,6.0,1.0,2.0,0.0,1.0,0.0,0.0,0.0,10.0
+AU_stisa_2024,continental,AU,STI strategy,2014,adopted (superseded),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+AU_cesa_2016_2025,continental,AU,education strategy,2016,adopted (superseded),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+AU_cesa_2026_2035,continental,AU,education strategy,2025,adopted,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0
+AU_gewe_strategy_2018,continental,AU,gender strategy,2018,adopted,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,3.0
+AU_digital_transformation_strategy_2020,continental,AU,digital/AI strategy,2020,adopted,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,3.0,0.0,0.0,0.0,5.0
+AU_ai_strategy_2024,continental,AU,digital/AI strategy,2024,adopted,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,6.0
+AU_agenda2063_styip_2024,continental,AU,development plan,2024,adopted,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+GH_sti_policy_2010,national,GH,STI policy,2010,adopted,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,4.0
+GH_sti_policy_2017_draft,national,GH,STI policy,2017,draft,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0,3.0,1.0,0.0,0.0,1.0,0.0,0.0,2.0,5.0
+GH_gender_policy_2015,national,GH,gender policy,2015,adopted,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,2.0
+GH_ai_strategy_2025,national,GH,digital/AI strategy,2025,adopted,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,6.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,7.0
+GH_mesti_mtdp_2026-2029,national,GH,sector plan,2025,adopted,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+NG_gender_policy_2021,national,NG,gender policy,2021,adopted,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,6.0,0.0,1.0,0.0,8.0
+NG_ai_strategy_2025,national,NG,digital/AI strategy,2025,adopted,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+KE_sti_policy_draft_2020,national,KE,STI policy,2020,draft,1.0,0.0,0.0,0.0,0.0,0.0,3.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0,2.0,1.0,2.0,1.0,3.0,10.0
+KE_gender_policy_2019,national,KE,gender policy,2019,adopted,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,0.0,0.0,0.0,2.0,0.0,1.0,0.0,5.0
+KE_ai_strategy_2025,national,KE,digital/AI strategy,2025,adopted,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,1.0
+RW_sti_policy_2020,national,RW,STI policy,2020,adopted,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,2.0
+RW_gender_policy_2021,national,RW,gender policy,2021,adopted,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0,3.0,0.0,0.0,0.0,1.0,0.0,0.0,2.0,4.0
+RW_ai_policy_2023,national,RW,digital/AI strategy,2023,adopted,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ZA_sti_white_paper_2019,national,ZA,STI policy,2019,adopted,0.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0,0.0,0.0,0.0,0.0,1.0,2.0,2.0,0.0,0.0,1.0,0.0,3.0,6.0
+ZA_sti_decadal_plan_2022,national,ZA,STI policy,2022,adopted,5.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,3.0,1.0,1.0,0.0,0.0,0.0,8.0,1.0,5.0
+ZA_gender_policy_framework_2000,national,ZA,gender policy,2000,adopted,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,3.0
+ZA_ai_policy_framework_2024,national,ZA,digital/AI strategy,2024,consultation framework,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ZA_dsti_app_2026_27,national,ZA,sector plan,2026,tabled,6.0,0.0,2.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,9.0,1.0,1.0
+DONOR_WB_ACE_Impact_PAD_2019,donor,WB,results framework,2019,approved,4.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,0.0
+DONOR_WB_ACE_Impact2_PAD_2019,donor,WB,results framework,2019,approved,3.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.0,0.0,0.0
+DONOR_WB_RSIF_PAD_2018,donor,WB,results framework,2018,approved,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,3.0,0.0,1.0
+DONOR_FCDO_SGCI2_Logframe_2026,donor,SGCI,results framework,2026,current,0.0,0.0,1.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,0.0,0.0
+DONOR_EU_AU_Innovation_Agenda_FirstYearAssessment_2025,donor,EU-AU,results framework,2025,published,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0
+DONOR_EU_AU_Innovation_Agenda_Roadmap_2023,donor,EU-AU,results framework,2023,published,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0
