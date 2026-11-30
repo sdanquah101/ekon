@@ -167,6 +167,19 @@ Among local authors, women's share in AI vs other computer science (`d_ai_vs_cs_
 
 There is no consistent AI penalty relative to the rest of computer science. Position steps for AI are small, and are excluded in South Africa, Portugal and Chile where computer science author lists are alphabetical.
 
+## 7b. Workstream F step 1: funded-startup lists (firms only)
+
+Protocol: `startup_list_protocol.md`. Lists: `coded/F_firms_ghana.csv` and `coded/F_firms_africa.csv`. No founder or personal data has been collected. Founder coding (F steps 2-3) waits on the data-protection and ethics steps.
+
+| List | Period | Threshold | Rounds | Firms | Main source |
+|---|---|---|---|---|---|
+| Ghana | Jan 2021 – Oct 2026 | ≥ US$100k | 80 (66 technology-based, in the analysis list) | 45 in the analysis list | Press and news search; 15 rounds also confirmed by Disrupt Africa headlines |
+| Africa-wide | Jan 2023 – Jul 2024 | ≥ US$1m | 133 | 125 | Disrupt Africa headlines |
+
+- **Ghana:** analysis-list rounds by year are 2021: 9, 2022: 11, 2023: 12, 2024: 15, 2025: 11, 2026: 8. 39 of 80 rows have a second, independent confirmation. The other rows, mostly from The Innovation Spark, need a human check (D-025).
+- **Africa-wide:** Nigeria 34, Egypt 30, South Africa 29, Kenya 16, DR Congo 3, and 21 rounds in 11 other countries. Collection had to stop at July 2024 because the source began refusing requests (D-026). The planned 2024-2026 window is therefore not covered, and all rows are coded from headlines.
+- **Coverage:** a single news source misses rounds. Request access to Africa: The Big Deal's database, as the guide suggests (F7), to measure coverage and extend the period.
+
 ## 8. Limits to state (guide Section 11, plus this pilot)
 
 - Gender is inferred and binary. Error rates are unknown until validation and are likely higher for African names. Nigeria fails the 20% coverage rule.

@@ -32,6 +32,9 @@ python -I scripts/10_figures.py
 python -I scripts/11_indicator_candidates.py  # Workstream I: candidate passages from raw/indicator_audit/docs
 python -I scripts/12_verify_quotes.py        # check coded quotes are verbatim
 python -I scripts/13_indicator_tabulate.py   # Q6 tables, figure 5, blind sheets for coder B
+python -I scripts/14_startup_archive.py 2021-01 2024-07 --cache-only  # Disrupt Africa headlines (fetches pages if not cached)
+python -I scripts/17_startup_screen.py       # screen headlines for funding events
+python -I scripts/18_startup_lists.py        # coded Ghana and Africa-wide firm lists
 ```
 
 WGND 2.0 files come from Harvard Dataverse (doi:10.7910/DVN/MSEGSJ): `name-gender-code`, `name-gender-code_langexp`, `name-gender_nocode`, `code-langcode`, saved as CSV under `raw/wgnd/`.
@@ -48,7 +51,8 @@ WGND 2.0 files come from Harvard Dataverse (doi:10.7910/DVN/MSEGSJ): `name-gende
 | D AI authorship | Light version only (AI subfield vs rest of computer science) (D-014) |
 | E Participation baselines | Done; large gaps for Kenya and Nigeria |
 | I Indicator audit | Coded by coder A for 32 documents; second human coder pending |
-| F, G, H, J, K Constructed datasets, survey, programme records | Templates and codebook only; need human coders, ethics approval and fieldwork |
+| F step 1 Funded-startup lists | Ghana 2021-2026 and Africa-wide Jan 2023 – Jul 2024 built (firms only); founder coding not started |
+| F (steps 2-7), G, H, J, K Constructed datasets, survey, programme records | Templates and codebook only; need human coders, ethics approval and fieldwork |
 | Gender validation | Samples drawn; hand-checking not done (D-013) |
 
 ## Personal data

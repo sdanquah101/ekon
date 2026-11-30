@@ -5,7 +5,7 @@ every 2 seconds, keeps the raw HTML unchanged in raw/startups/archive/, and
 writes clean/startup_headlines.csv (date, title, url). Already-fetched pages
 are reused.
 
-Usage: python -I scripts/14_startup_archive.py 2021-01 2026-10
+Usage: python -I scripts/14_startup_archive.py 2021-01 2026-10 [--cache-only]
 """
 import html
 import os
@@ -52,12 +52,17 @@ def get(url, path):
     raise RuntimeError(f"failed {url}")
 
 
+CACHE_ONLY = "--cache-only" in sys.argv
+args = [a for a in sys.argv[1:] if not a.startswith("--")]
 rows = []
-for y, m in months(sys.argv[1], sys.argv[2]):
+for y, m in months(args[0], args[1]):
     page = 1
     while True:
         url = f"https://disruptafrica.com/{y}/{m:02d}/" + (f"page/{page}/" if page > 1 else "")
-        t = get(url, os.path.join(RAW, f"{y}-{m:02d}-p{page}.html"))
+        path = os.path.join(RAW, f"{y}-{m:02d}-p{page}.html")
+        if CACHE_ONLY and not os.path.exists(path):
+            break
+        t = get(url, path)
         if t is None:
             break
         found = re.findall(r'<h[23][^>]*>\s*<a[^>]+href="(https://disruptafrica\.com/(\d{4})/(\d{2})/(\d{2})/[^"]+)"[^>]*>(.*?)</a>', t, re.S)

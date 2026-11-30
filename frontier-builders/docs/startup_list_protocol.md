@@ -46,3 +46,8 @@ One row per funding event. A firm with several rounds has several rows, linked b
 
 ## Limits
 One news source captures only part of announced funding. Its coverage can be checked against The Big Deal's database once access is granted. Announced amounts are as reported and are not audited.
+
+## Status (30 Nov 2026)
+- Africa-wide period is Jan 2023 – Jul 2024, not Jan 2024 – Oct 2026 (D-026); coded from headlines only.
+- Ghana rows from The Innovation Spark could not be re-read in this session (D-025); `verified_by_second_read` marks them.
+- Double-coding: `coded/F_double_code_sample_blind.csv` holds a 15% random sample of the Africa-window headlines (seed 11) for a second coder; compare with `coded/F_headline_decisions.csv` using `scripts/09_kappa.py`.
