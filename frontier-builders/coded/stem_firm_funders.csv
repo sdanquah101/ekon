@@ -1,0 +1,459 @@
+firm_id,firm_name,country,funder,source,funding_detail,in_africa_20k
+N000821,Popote,KE,GreenHouse Capital,disrupt_africa,2021-02-05: amount n/a (investors: GreenHouse Capital) [https://disruptafrica.com/2021/02/05/kenyan-fintech-startup-popote-raises-funding-from-greenhouse-capital/],True
+N000826,Raise,KE,Microtraction,disrupt_africa,2021-02-26: $25000 (investors: Microtraction) [https://disruptafrica.com/2021/02/26/kenyan-fundraising-platform-raise-secures-25k-investment-from-microtraction/],True
+N000079,Moja Ride,CI,Toyota Tsusho,disrupt_africa,2021-03-08: amount n/a (investors: Toyota Tsusho) [https://disruptafrica.com/2021/03/08/ivory-coast-transport-startup-moja-ride-raises-funding-from-toyota-tsusho/],True
+N001264,Adumo,ZA,IFC,disrupt_africa,2021-03-10: $15000000 (investors: IFC) [https://disruptafrica.com/2021/03/10/sa-fintech-startup-adumo-raises-15m-from-ifc/],True
+N000510,Complete Farmer,GH,Ingressive Capital,disrupt_africa,2021-03-23: amount n/a (investors: Ingressive Capital) [https://disruptafrica.com/2021/03/23/ghanas-complete-farmer-secures-funding-from-ingressive-capital/],True
+N001304,“gold digitalisation” startup Troygold,ZA,Crossfin,disrupt_africa,2021-04-14: amount n/a (investors: Crossfin) [https://disruptafrica.com/2021/04/14/sa-gold-digitalisation-startup-troygold-secures-funding-from-crossfin/],True
+N001352,Sendmarc,ZA,Kalon Venture Partners,disrupt_africa,2021-04-16: amount n/a (investors: Kalon Venture Partners) [https://disruptafrica.com/2021/04/16/sa-cybersecurity-startup-sendmarc-secures-follow-on-funding-from-kalon-venture-partners/],True
+N001161,Kasha,RW,Mastercard,disrupt_africa,2021-05-06: amount n/a (investors: Mastercard) [https://disruptafrica.com/2021/05/06/rwandan-e-commerce-startup-kasha-secures-funding-from-mastercard/],True
+N000087,startups,CI,I&P,disrupt_africa,2021-05-10: amount n/a (investors: I&P) [https://disruptafrica.com/2021/05/10/2-ivory-coast-based-fintech-startups-secure-funding-from-ip/],True
+N000396,Telda,EG,Sequoia Capital,disrupt_africa,2021-05-18: $5000000 (investors: Sequoia Capital) [https://disruptafrica.com/2021/05/18/egyptian-fintech-startup-telda-raises-5m-pre-seed-round-led-by-sequoia-capital/],True
+N001352,Sendmarc,ZA,Endeavor South Africa,disrupt_africa,2021-06-08: amount n/a (investors: Endeavor South Africa) [https://disruptafrica.com/2021/06/08/sa-cybersecurity-sendmarc-raises-funding-from-endeavor-south-africa/],True
+N000932,Sayna,MG,I&P,disrupt_africa,2021-06-29: amount n/a (investors: I&P) [https://disruptafrica.com/2021/06/29/malagasy-ed-tech-startup-sayna-raises-funding-from-ip-miarakap/],True
+N001272,Brown and Ayo,ZA,Enygma Ventures,disrupt_africa,2021-07-02: $276000 (investors: Enygma Ventures) [https://disruptafrica.com/2021/07/02/sa-online-haircare-platform-brown-and-ayo-raises-276k-funding-from-enygma-ventures/],True
+N001327,Naked,ZA,Naspers,disrupt_africa,2021-08-05: $11000000 (investors: Naspers) [https://disruptafrica.com/2021/08/05/sa-insurtech-startup-naked-raises-11m-series-a-funding-round-led-by-naspers/],True
+N001154,Zowasel,NG,Guinness,disrupt_africa,2021-08-09: $100000 (investors: Guinness) [https://disruptafrica.com/2021/08/09/nigerian-agri-tech-startup-zowasel-raises-100k-financing-from-guinness-promasidor/],True
+N000178,Brimore,EG,Fawry,disrupt_africa,2021-09-22: amount n/a (investors: Fawry) [https://disruptafrica.com/2021/09/22/egyptian-social-commerce-startup-brimore-secures-investment-from-fawry/],True
+N001307,HelloHR,ZA,Finclusion Group,disrupt_africa,2021-09-23: amount n/a (investors: Finclusion Group) [https://disruptafrica.com/2021/09/23/sa-payroll-software-startup-hellohr-raises-funding-from-finclusion-group/],True
+N001079,Mono,NG,Tiger Global,disrupt_africa,2021-10-12: $15000000 (investors: Tiger Global) [https://disruptafrica.com/2021/10/12/nigerian-fintech-startup-mono-raises-15m-series-a-round-led-by-tiger-global/],True
+N001223,Lamma,TN,Orange Ventures,disrupt_africa,2021-10-13: amount n/a (investors: Orange Ventures) [https://disruptafrica.com/2021/10/13/tunisian-logistics-startup-lamma-raises-funding-from-orange-ventures/],True
+N001001,Chooya,NG,Entrepreneurship World Cup,disrupt_africa,2021-11-15: $100000 (investors: Entrepreneurship World Cup) [https://disruptafrica.com/2021/11/15/nigerian-marketing-chooya-receives-100k-support-from-entrepreneurship-world-cup/],True
+N001076,Mecho Autotech,NG,Ingressive Capital,disrupt_africa,2021-11-22: amount n/a (investors: Ingressive Capital) [https://disruptafrica.com/2021/11/22/nigerias-mecho-autotech-raises-funding-from-ingressive-capital/],True
+N000067,CinetPay,CI,Flutterwave,disrupt_africa,2021-12-09: $2400000 (investors: Flutterwave) [https://disruptafrica.com/2021/12/09/ivory-coast-based-fintech-startup-cinetpay-raises-2-4m-seed-round-from-flutterwave-4dx-ventures/],True
+N001024,Edukoya,NG,Target Global,disrupt_africa,2021-12-15: $3500000 (investors: Target Global) [https://disruptafrica.com/2021/12/15/nigerian-ed-tech-startup-edukoya-raises-3-5m-pre-seed-round-led-by-target-global/],True
+N001101,Pivo,NG,Microtraction,disrupt_africa,2022-01-19: amount n/a (investors: Microtraction) [https://disruptafrica.com/2022/01/19/nigerian-fintech-startup-pivo-raises-funding-from-microtraction/],True
+N001299,Floatpays,ZA,Naspers Foundry,disrupt_africa,2022-02-23: $1000000 (investors: Naspers Foundry) [https://disruptafrica.com/2022/02/23/sa-wage-access-startup-floatpays-secures-1m-funding-from-naspers-foundry/],True
+N000295,Milezmore,EG,Brimore,disrupt_africa,2022-03-02: $5000000 (investors: Brimore) [https://disruptafrica.com/2022/03/02/egyptian-logistics-startup-milezmore-raises-5m-pre-seed-round-from-brimore/],True
+N001049,Hello Tractor,NG,Heifer International,disrupt_africa,2022-05-02: $1000000 (investors: Heifer International) [https://disruptafrica.com/2022/05/02/nigerias-hello-tractor-raises-1m-from-heifer-international-for-payg-tractor-financing-project/],True
+N001328,Nile,ZA,Naspers Foundry,disrupt_africa,2022-05-19: $5100000 (investors: Naspers Foundry) [https://disruptafrica.com/2022/05/19/sa-agri-tech-startup-nile-raises-5-1m-funding-round-led-by-naspers-foundry/],True
+N000948,Finclusion Group,MU,Cairo Angels,disrupt_africa,2022-06-02: amount n/a (investors: Cairo Angels) [https://disruptafrica.com/2022/06/02/mauritius-based-fintech-startup-finclusion-group-raises-funding-from-cairo-angels/],True
+N001345,Rentoza,ZA,Mineworkers Investment Company,disrupt_africa,2022-06-06: $1300000 (investors: Mineworkers Investment Company) [https://disruptafrica.com/2022/06/06/sa-rentals-marketplace-rentoza-raises-1-3m-funding-from-mineworkers-investment-company/],True
+N000954,VantagePay,MU,Crossfin,disrupt_africa,2022-06-10: amount n/a (investors: Crossfin) [https://disruptafrica.com/2022/06/10/mauritius-based-vantagepay-secures-pre-series-a-funding-from-crossfin/],True
+F019393,MTek Services,KE,Finclusion Group,disrupt_africa,2022-06-23: $3000000 (investors: Finclusion Group) [https://disruptafrica.com/2022/06/23/kenyan-insurtech-startup-mtek-raises-3m-funding-from-finclusion-group/],True
+N001080,Moove,NG,British International Investment,disrupt_africa,2022-07-01: $20000000 (investors: British International Investment) [https://disruptafrica.com/2022/07/01/nigerian-mobility-fintech-startup-moove-raises-20m-from-british-international-investment/],True
+F027257,SolarTaxi,GH,Persistent,disrupt_africa,2022-07-08: amount n/a (investors: Persistent) [https://disruptafrica.com/2022/07/08/ghanas-solartaxi-secures-funding-from-persistent-to-scale-offering/],True
+N001135,TeamApt,NG,QED Investors,disrupt_africa,2022-08-12: amount n/a (investors: QED Investors) [https://disruptafrica.com/2022/08/12/nigerian-fintech-startup-teamapt-raises-significant-funding-round-from-qed-investors/],True
+N001363,Strove,ZA,Japanese VC,disrupt_africa,2022-10-17: amount n/a (investors: Japanese VC) [https://disruptafrica.com/2022/10/17/sa-employee-wellness-platform-strove-raises-funding-from-japanese-vc/],True
+F002473,Sendy,KE,MOL PLUS,disrupt_africa,2022-11-09: amount n/a (investors: MOL PLUS) [https://disruptafrica.com/2022/11/09/kenyas-sendy-receives-investment-from-mol-plus-to-scale-fulfillment-services-across-africa/],True
+N001098,Owoafara,NG,ShEquity,disrupt_africa,2022-12-12: amount n/a (investors: ShEquity) [https://disruptafrica.com/2022/12/12/nigerian-fintech-startup-owoafara-raises-funding-from-shequity/],True
+F013455,Quro Medical,ZA,Mineworkers Investment Company,disrupt_africa,2023-05-10: $1300000 (investors: Mineworkers Investment Company) [https://disruptafrica.com/2023/05/10/sa-e-health-startup-quro-medical-raises-1-3m-funding-from-mineworkers-investment-company/],True
+N001289,DigsConnect,ZA,Intaba Capital,disrupt_africa,2023-05-11: amount n/a (investors: Intaba Capital) [https://disruptafrica.com/2023/05/11/sa-student-housing-startup-digsconnect-secures-funding-from-intaba-capital/],True
+N000874,Chari,MA,Plug and Play,disrupt_africa,2023-05-17: amount n/a (investors: Plug and Play) [https://disruptafrica.com/2023/05/17/moroccan-b2b-e-commerce-startup-chari-secures-follow-on-funding-from-plug-and-play/],True
+N000980,AFEX,NG,BII,disrupt_africa,2023-11-02: $26500000 (investors: BII) [https://disruptafrica.com/2023/11/02/nigerian-commodities-startup-afex-raises-26-5m-funding-from-bii/],True
+N000874,Chari,MA,UM6P Ventures,disrupt_africa,2023-11-21: amount n/a (investors: UM6P Ventures) [https://disruptafrica.com/2023/11/21/moroccos-chari-raises-funding-from-um6p-ventures/],True
+N000752,Badili,KE,E3 Capital,disrupt_africa,2024-01-11: amount n/a (investors: E3 Capital) [https://disruptafrica.com/2024/01/11/kenyan-re-commerce-startup-badili-secures-seed-funding-from-e3-capital/],True
+N000793,KOKO,KE,RMB,disrupt_africa,2024-01-16: amount n/a (investors: RMB) [https://disruptafrica.com/2024/01/16/kenyan-climate-tech-startup-koko-secures-funding-from-rmb/],True
+N001339,Planet42,ZA,Standard Bank,disrupt_africa,2024-03-19: $15800000 (investors: Standard Bank) [https://disruptafrica.com/2024/03/19/sa-car-subscription-startup-planet42-raises-15-8m-funding-from-standard-bank/],True
+N001298,Float,ZA,Standard Bank,disrupt_africa,2024-03-21: $11000000 (investors: Standard Bank) [https://disruptafrica.com/2024/03/21/sa-fintech-startup-float-secures-11m-funding-facility-from-standard-bank/],True
+N000218,El Kheta,EG,EdVentures,disrupt_africa,2024-07-04: $400000 (investors: EdVentures) [https://disruptafrica.com/2024/07/04/egyptian-ed-tech-startup-el-kheta-raises-400k-funding-from-edventures/],True
+N000985,"Aquarech, Nigeria’s CoAmana",NG,Village Capital,disrupt_africa,2024-07-24: amount n/a (investors: Village Capital) [https://disruptafrica.com/2024/07/24/kenyas-aquarech-nigerias-coamana-raise-funding-from-village-capital/],True
+N000085,Société Médicale de Moyens et d'Équipement,CI,IFC,ifc,26-May-2000: IFC Loan US$1.1m [IFC project 10043],True
+N001383,AIRTEL NETWORKS ZAMBIA PLC,ZM,IFC,ifc,20-Apr-2000: IFC Loan US$3.74m [IFC project 10061],True
+N001115,SAFETY CENTRE INTERNATIONAL LIMITED,NG,IFC,ifc,07-Jun-2000: IFC Loan US$0.58m [IFC project 10105],True
+N001204,Swazi Wattle Industries (Pty) Ltd,SZ,IFC,ifc,11-May-2000: IFC Loan US$1.05m [IFC project 10154],True
+N001371,Tusk Project Management (Pty) Ltd,ZA,IFC,ifc,16-Jun-2000: IFC Loan US$2.03m [IFC project 10199],True
+N000896,MEDI TELECOM,MA,IFC,ifc,27-Jul-2000: IFC Loan US$93.95m [IFC project 10200],True
+N000095,FME GAZ,CM,IFC,ifc,30-Jul-2001: IFC Loan US$0.31m [IFC project 10314],True
+N000266,IT WORX EGYPT,EG,IFC,ifc,19-Dec-2000: IFC Equity US$2.5m [IFC project 10401],True
+N000103,ORANGE CAMEROUN SA,CM,IFC,ifc,07-Dec-2001: IFC Guarantee US$13.3m [IFC project 10402],True
+N000843,TATA CHEMICALS MAGADI LTD,KE,IFC,ifc,06-Nov-2003: IFC Loan US$26.0m [IFC project 10520],True
+N000957,Auto Body Grand Prix Lda,MZ,IFC,ifc,13-Jun-2001: IFC Loan US$0.44m [IFC project 10692],True
+N001303,Freecom (Proprietary) Limited,ZA,IFC,ifc,24-Apr-2001: IFC Loan US$0.4m [IFC project 10755],True
+N000145,ALEXANDRIA AUTOMOTIVE CASTING FREE ZONE SAE,EG,IFC,ifc,28-Mar-2001: IFC Loan US$4.74m [IFC project 10760],True
+N001350,Rubico Holding SA (Pty) Ltd.,ZA,IFC,ifc,26-Jun-2001: IFC Equity US$5.0m [IFC project 10790],True
+N000142,"Al-Amir for Sanitary Ware Production, S.A.E.",EG,IFC,ifc,06-Dec-2001: IFC Loan US$6.0m [IFC project 10947],True
+N000327,ORASCOM CONSTRUCTION INDUSTRIES SAE,EG,IFC,ifc,23-Jan-2002: IFC Loan US$25.0m [IFC project 11138],True
+N000122,MITTAL STEEL ANNABA SPA,DZ,IFC,ifc,15-May-2003: IFC Loan US$25.0m [IFC project 11165],True
+F005304,MTN Nigeria Communications PLC,NG,IFC,ifc,06-Jun-2002: IFC Loan US$100.0m [IFC project 11206],True
+N000356,Sekem Holding Company,EG,IFC,ifc,28-Mar-2002: IFC Loan US$5.0m [IFC project 11322],True
+N000926,COTTONLINE SA,MG,IFC,ifc,29-Aug-2003: IFC Loan US$5.0m [IFC project 11442],True
+N000094,ENEO CAMEROON SA,CM,IFC,ifc,18-May-2006: IFC Loan US$85.21m [IFC project 11579],True
+N000203,DP WORLD SOKHNA,EG,IFC,ifc,04-Mar-2004: IFC Loan US$20.0m [IFC project 20055],True
+N000741,KENYA AIRWAYS PLC,KE,IFC,ifc,05-Feb-2003: IFC Loan US$15.0m [IFC project 20280],True
+N000039,Celtel Congo (RDC) s.p.r.l.,CD,IFC,ifc,12-Jun-2003: IFC Loan US$20.0m [IFC project 20351],True
+N000281,LECICO EGYPT S.A.E.,EG,IFC,ifc,10-Sep-2003: IFC Loan US$14.75m [IFC project 20952],True
+N000147,ALEXANDRIA FIBER COMPANY S.A.E,EG,IFC,ifc,29-Jun-2004: IFC Loan US$10.4m [IFC project 21902],True
+N001182,KOUNOUNE POWER,SN,IFC,ifc,17-May-2005: IFC Loan US$19.9m [IFC project 22410],True
+N001282,CITY OF JOHANNESBURG,ZA,IFC,ifc,25-Mar-2004: IFC Guarantee US$50.0m [IFC project 22843],True
+N000651,SCANCOM LIMITED,GH,IFC,ifc,06-Apr-2005: IFC Loan US$40.0m [IFC project 23495],True
+N000100,Nosa Sarl,CM,IFC,ifc,27-Jun-2005: IFC Loan US$1.06m [IFC project 24092],True
+N000089,3T Cameroun,CM,IFC,ifc,19-Dec-2005: IFC Loan US$1.3m [IFC project 24271],True
+N001273,BUFFALO CITY MUNICIPALITY,ZA,IFC,ifc,20-Jan-2006: IFC Guarantee US$15.77m [IFC project 24363],True
+N001240,BUJAGALI ENERGY LIMITED,UG,IFC,ifc,26-Apr-2007: IFC Loan US$130.0m [IFC project 24408],True
+N001126,SocketWorks Nigeria Limited,NG,IFC,ifc,08-Feb-2006: IFC Loan US$2.5m [IFC project 24536],True
+N000831,RVR INVESTMENTS (PTY) LIMITED,KE,IFC,ifc,12-Oct-2006: IFC Loan US$32.0m [IFC project 24766],True
+N001060,INDORAMA ELEME PETROCHEMICALS LIMITED,NG,IFC,ifc,06-Jul-2006: IFC Loan US$75.0m [IFC project 24802],True
+N000737,ADVANCED BIO EXTRACTS LIMITED,KE,IFC,ifc,23-Jun-2006: IFC Loan US$9.0m [IFC project 24994],True
+N001160,INTRASPEED LTD,RW,IFC,ifc,18-Oct-2006: IFC Loan US$7.5m [IFC project 25039],True
+N001238,Tanzania Railway Corporation,TZ,IFC,ifc,26-Jul-2007: IFC Loan US$44.0m [IFC project 25151],True
+N001054,HYGEIA NIGERIA LIMITED,NG,IFC,ifc,25-Jan-2007: IFC Loan US$3.04m [IFC project 25324],True
+N001199,SOCOCIM INDUSTRIES,SN,IFC,ifc,21-Dec-2006: IFC Loan US$25.13m [IFC project 25363],True
+N000371,SOUTH ASIAN PETROCHEM LIMITED,EG,IFC,ifc,10-Dec-2007: IFC Loan US$33.34m [IFC project 25466],True
+N001332,OMNIA FERTILIZER LIMITED,ZA,IFC,ifc,21-Jun-2007: IFC Risk Management US$39.0m [IFC project 25566],True
+F006054,Umeme Limited,UG,IFC,ifc,20-Jun-2009: IFC Loan US$25.0m [IFC project 25788],True
+N001283,COLUMBUS STAINLESS (PTY) LTD,ZA,IFC,ifc,25-Jun-2009: IFC Loan US$50.0m [IFC project 25912],True
+N000155,ANDALUSIA ARABIAN HOLDING COMPANY,EG,IFC,ifc,16-Aug-2007: IFC Loan US$25.0m [IFC project 25918],True
+N000097,KRIBI POWER DEVELOPMENT COMPANY S.A.,CM,IFC,ifc,10-Nov-2011: IFC Loan US$85.2m [IFC project 25978],True
+N000906,Régie Autonome Intercommunale de Distribution d’Eau et d’Electricité d’El Jadida (RADEEJ),MA,IFC,ifc,03-Apr-2008: IFC Guarantee US$20.64m [IFC project 26179],True
+F021861,Moov Africa Burkina,BF,IFC,ifc,10-Jan-2008: IFC Loan US$41.98m [IFC project 26231],True
+N000193,CREDIT AGRICOLE EGYPT S.A.E.,EG,IFC,ifc,05-Jun-2009: IFC Guarantee US$15.78m [IFC project 26554],True
+N000064,AZITO ENERGIE SA,CI,IFC,ifc,17-May-2012: IFC Loan US$125.0m [IFC project 26619],True
+N001157,BANQUE RWANDAISE DE DEVELOPPEMENT SARL,RW,IFC,ifc,22-May-2008: IFC Guarantee US$4.78m [IFC project 26715],True
+N001217,FUBA PRINTED CIRCUIT TUNISIA SA,TN,IFC,ifc,25-Jun-2008: IFC Equity US$12.65m [IFC project 26716],True
+N001229,TAV TUNISIE S.A.,TN,IFC,ifc,21-Apr-2008: IFC Loan US$213.4m [IFC project 26913],True
+N000313,NILE SUEZ SPINNING AND WEAVING SAE,EG,IFC,ifc,13-Jun-2008: IFC Loan US$20.0m [IFC project 27155],True
+N000459,Airtel Ghana,GH,IFC,ifc,11-Jun-2009: IFC Loan US$90.0m [IFC project 27449],True
+N001052,HTN TOWERS LIMITED,NG,IFC,ifc,12-Aug-2011: IFC Loan US$100.0m [IFC project 27737],True
+N001175,Compagnie Marocco Senegalaise d'Electricite de Saint Louis SA,SN,IFC,ifc,11-Jan-2010: IFC Equity US$0.75m [IFC project 27790],True
+N001209,ContourGlobal Togo SA,TG,IFC,ifc,22-Dec-2009: IFC Loan US$14.0m [IFC project 27849],True
+N001212,AMEN SANTE S.A.,TN,IFC,ifc,18-Jun-2010: IFC Equity US$8.21m [IFC project 27984],True
+N000055,Tigo RDC - MIC Ltd,CD,IFC,ifc,25-Sep-2009: IFC Loan US$50.0m [IFC project 28033],True
+F014350,Esoko,GH,IFC,ifc,18-Jun-2010: IFC Equity US$1.25m [IFC project 28296],True
+N000092,DIBAMBA POWER DEVELOPMENT COMPANY,CM,IFC,ifc,29-Jun-2010: IFC Loan US$30.73m [IFC project 28529],True
+N000822,KENYA POWER AND LIGHTING COMPANY LIMITED,KE,IFC,ifc,23-Mar-2012: IFC Loan US$50.0m [IFC project 28550],True
+F022624,Moov Africa Tchad,TD,IFC,ifc,10-Dec-2009: IFC Loan US$21.2m [IFC project 28644],True
+F005715,Vodafone,GH,IFC,ifc,06-May-2010: IFC Loan US$100.0m [IFC project 28700],True
+N000212,EGYPTIAN INDIAN POLYESTER COMPANY SAE,EG,IFC,ifc,12-Oct-2010: IFC Loan US$35.0m [IFC project 28878],True
+N001198,SOCIETE EIFFAGE DE LA CONCESSION DE L'AUTOROUTE DE L'AVENIR S.A.,SN,IFC,ifc,30-Sep-2010: IFC Loan US$31.72m [IFC project 29008],True
+N000330,ORIENT INVESTMENT PROPERTIES LTD,EG,IFC,ifc,06-May-2010: IFC Equity US$120.0m [IFC project 29128],True
+N001210,SOCIETE LOME CONTAINER TERMINAL,TG,IFC,ifc,06-Jan-2011: IFC Loan US$116.21m [IFC project 29197],True
+N001318,LIFE HEALTHCARE GROUP (PTY) LTD,ZA,IFC,ifc,03-Jun-2010: IFC Equity US$150.0m [IFC project 29199],True
+N000242,GALAXY CHEMICALS EGYPT SAE,EG,IFC,ifc,28-Jul-2010: IFC Loan US$12.0m [IFC project 29246],True
+N001254,ROOFINGS LIMITED,UG,IFC,ifc,29-Jun-2010: IFC Loan US$25.0m [IFC project 29274],True
+N000782,GULF POWER LIMITED,KE,IFC,ifc,31-Oct-2012: IFC Loan US$27.82m [IFC project 29418],True
+N000504,Chase Petroleum Ghana Limited,GH,IFC,ifc,03-Jun-2010: IFC Guarantee US$150.0m [IFC project 29481],True
+N001055,IHS NIGERIA LIMITED,NG,IFC,ifc,18-Nov-2010: IFC Loan US$84.0m [IFC project 29741],True
+N001369,TERACO DATA ENVIRONMENTS (PTY) LTD,ZA,IFC,ifc,13-Dec-2010: IFC Loan US$4.92m [IFC project 29767],True
+N000844,THIKA POWER LIMITED,KE,IFC,ifc,15-Dec-2011: IFC Loan US$37.41m [IFC project 29801],True
+N001364,SUMITOMO RUBBER SOUTH AFRICA (PTY) LTD,ZA,IFC,ifc,03-Jun-2011: IFC Loan US$21.84m [IFC project 30078],True
+N001171,VITAFOAM SIERRA LEONE LIMITED,SL,IFC,ifc,12-Sep-2011: IFC Loan US$2.85m [IFC project 30082],True
+N001176,COMPAGNIE MAROCCO-SENEGALAISE D'ELECTRICITE LOUGA SA,SN,IFC,ifc,24-May-2011: IFC Equity US$0.8m [IFC project 30094],True
+N000680,Takoradi International Company,GH,IFC,ifc,15-Mar-2012: IFC Loan US$105.0m [IFC project 30228],True
+N000181,CAIRO FOR INVESTMENT AND REAL ESTATE DEVELOPMENT SAE,EG,IFC,ifc,19-Mar-2012: IFC Loan US$15.0m [IFC project 30323],True
+N001162,Magerwa,RW,IFC,ifc,19-Apr-2011: IFC Loan US$11.0m [IFC project 30381],True
+N001058,INDORAMA ELEME FERTILIZER AND CHEMICALS FZE,NG,IFC,ifc,13-Dec-2012: IFC Loan US$150.0m [IFC project 30967],True
+N001315,Kaxu Solar One (RF) Proprietary Limited,ZA,IFC,ifc,05-Jun-2012: IFC Loan US$160.54m [IFC project 31083],True
+N000312,NILE KORDSA COMPANY FOR INDUSTRIAL FABRICS S.A.E.,EG,IFC,ifc,04-Apr-2012: IFC Loan US$11.0m [IFC project 31441],True
+F012618,Hans Merensky Holdings Pty. Ltd.,ZA,IFC,ifc,29-Nov-2012: IFC Equity US$34.59m [IFC project 31557],True
+N000069,COMPAGNIE IVOIRIENNE DE PRODUCTION D'ELECTRICITE,CI,IFC,ifc,01-Aug-2013: IFC Loan US$132.54m [IFC project 31833],True
+N001360,SRF FLEXIPAK (SOUTH AFRICA) (PTY) LTD,ZA,IFC,ifc,08-Jun-2012: IFC Loan US$40.0m [IFC project 31885],True
+N001243,EATON TOWERS UGANDA LTD,UG,IFC,ifc,01-Jun-2012: IFC Loan US$30.0m [IFC project 32038],True
+N000061,INTERNATIONAL AIRCRAFT SERVICES LIMITED,CI,IFC,ifc,18-Mar-2013: IFC Loan US$7.0m [IFC project 32061],True
+N001085,NATURAL PRIME RESOURCES NIGERIA LIMITED,NG,IFC,ifc,08-May-2013: IFC Loan US$30.4m [IFC project 32209],True
+N000943,BB ENERGY (GULF) DMCC,MR,IFC,ifc,26-Jul-2012: IFC Loan US$150.0m [IFC project 32329],True
+N000977,TRUSTCO GROUP HOLDING (PTY) LTD,NA,IFC,ifc,08-Aug-2013: IFC Loan US$30.41m [IFC project 32336],True
+N001205,CLINIQUE PROVIDENCE,TD,IFC,ifc,06-May-2015: IFC Loan US$1.38m [IFC project 32607],True
+N000969,MIDAL CABLES INTERNATIONAL LIMITADA,MZ,IFC,ifc,13-Jun-2013: IFC Loan US$40.0m [IFC project 32703],True
+N000887,INSTITUT DES HAUTES ETUDES DE MANAGEMENT,MA,IFC,ifc,16-Apr-2013: IFC Equity US$7.0m [IFC project 32773],True
+N000987,AZURA POWER WEST AFRICA LIMITED,NG,IFC,ifc,01-May-2014: IFC Loan US$155.0m [IFC project 32859],True
+N000960,CENTRAL TERMICA DE RESSANO GARCIA SA,MZ,IFC,ifc,15-Oct-2015: IFC Risk Management US$59.95m [IFC project 33020],True
+N001267,AMAKHALA EMOYENI RE PROJECT 1 (RF) (PTY) LTD,ZA,IFC,ifc,14-Mar-2013: IFC Loan US$70.7m [IFC project 33257],True
+N000219,ELIF PLASTIK AMBALAJ SANAYI VE TICARET ANONIM SIRKETI,EG,IFC,ifc,25-Jun-2013: IFC Loan US$35.5m [IFC project 33338],True
+N000544,Ghana Grid Company,GH,IFC,ifc,03-Apr-2014: IFC Loan US$65.0m [IFC project 33512],True
+N001011,DANGOTE INDUSTRIES LIMITED,NG,IFC,ifc,26-May-2016: IFC Loan US$150.0m [IFC project 33744],True
+N001202,TOBENE POWER SA,SN,IFC,ifc,19-Dec-2013: IFC Loan US$46.22m [IFC project 33841],True
+N001022,ECHO SCAN SERVICES LIMITED,NG,IFC,ifc,25-Sep-2014: IFC Equity US$11.6m [IFC project 33951],True
+N000436,MM Ethiopia JV,ET,IFC,ifc,nan: IFC  US$nanm [IFC project 33983],True
+N001378,Xina Solar One RF (Pty) Ltd,ZA,IFC,ifc,09-Jul-2014: IFC Risk Management US$52.15m [IFC project 34051],True
+N000048,PPC BARNET DRC MANUFACTURING SA,CD,IFC,ifc,05-Jun-2014: IFC Loan US$67.3m [IFC project 34135],True
+N001323,MA AUTOMOTIVE ROSSLYN (PTY) LTD,ZA,IFC,ifc,03-Dec-2013: IFC Equity US$27.32m [IFC project 34366],True
+N000444,SOCIETE D'EXPLOITATION DU TRANSGABONAIS,GA,IFC,ifc,14-Jun-2016: IFC Loan US$50.18m [IFC project 34400],True
+N000046,NYUMBA YA AKIBA SA,CD,IFC,ifc,05-Jun-2014: IFC Loan US$30.0m [IFC project 34623],True
+N000966,"M.M INTEGRATED STEEL MILLS (MOZAMBIQUE), LIMITADA",MZ,IFC,ifc,06-Feb-2015: IFC Loan US$13.5m [IFC project 34708],True
+F042822,Niimble,ZA,IFC,ifc,05-Apr-2017: IFC Loan US$87.4m [IFC project 34798],True
+N000434,INDEPENDENT PETROLEUM GROUP K.S.C.P,ET,IFC,ifc,08-May-2014: IFC Loan US$150.0m [IFC project 34934],True
+N000184,CARBON HOLDINGS LIMITED,EG,IFC,ifc,25-May-2016: IFC Loan US$25.0m [IFC project 35033],True
+N000787,ISO HEALTHCARE LIMITED,KE,IFC,ifc,27-Oct-2015: IFC Loan US$5.73m [IFC project 35077],True
+N001172,CG CAP DES BICHES SENEGAL,SN,IFC,ifc,25-Jun-2015: IFC Risk Management US$9.0m [IFC project 35175],True
+N000374,SPHINX GLASS SAE,EG,IFC,ifc,16-Jun-2015: IFC Equity US$33.3m [IFC project 35288],True
+N000778,Goodlife Pharmacy,KE,IFC,ifc,29-Jan-2015: IFC Loan US$4.5m [IFC project 35404],True
+N000939,SEGOU SOLAIRE SA,ML,IFC,ifc,17-May-2017: IFC Risk Management US$21.24m [IFC project 35853],True
+N001265,ADVTECH LTD,ZA,IFC,ifc,31-May-2016: IFC Equity US$20.93m [IFC project 36211],True
+N000865,WIENCO LIBERIA LTD,LR,IFC,ifc,15-Jan-2015: IFC Loan US$2.5m [IFC project 36357],True
+N000795,KTDA POWER COMPANY LTD,KE,IFC,ifc,11-Nov-2015: IFC Loan US$12.5m [IFC project 36402],True
+N000959,"CENTRAL SOLAR DE MOCUBA, S.A",MZ,IFC,ifc,27-Oct-2016: IFC Risk Management US$23.0m [IFC project 36787],True
+N000369,SONKER BUNKERING COMPANY S.A.E.,EG,IFC,ifc,24-Nov-2015: IFC Loan US$97.0m [IFC project 36828],True
+N000019,ZINA SOLAIRE SA,BF,IFC,ifc,04-Aug-2017: IFC Risk Management US$12.52m [IFC project 36857],True
+N000040,CIMENTERIE DE LUKALA,CD,IFC,ifc,02-Oct-2015: IFC Equity US$22.0m [IFC project 36898],True
+N000293,MIDDLE EAST GLASS MANUFACTURING COMPANY S.A.E,EG,IFC,ifc,21-Feb-2019: IFC Loan US$30.0m [IFC project 37095],True
+F004746,Comores Télécom,KM,IFC,ifc,15-Mar-2018: IFC Loan US$15.88m [IFC project 37209],True
+N000159,ARC FOR RENEWABLE ENERGY SAE,EG,IFC,ifc,20-Jul-2017: IFC Risk Management US$24.0m [IFC project 37580],True
+N000338,PHOENIX POWER 1 SAE,EG,IFC,ifc,20-Jul-2017: IFC Risk Management US$25.0m [IFC project 37591],True
+N000195,CTGI RENEWBLE ENERGY EGYPT SOLAR 1 SAE,EG,IFC,ifc,29-Sep-2017: IFC Risk Management US$20.0m [IFC project 37633],True
+N000197,DELTA FOR RENEWABLE ENERGY SAE,EG,IFC,ifc,29-Sep-2017: IFC Risk Management US$20.0m [IFC project 37636],True
+N000391,TAQA ARABIA FOR SOLAR ENERGY S.A.E.,EG,IFC,ifc,20-Jul-2017: IFC Risk Management US$24.0m [IFC project 37637],True
+F019855,Nachtigal Hydro Power Company,CM,IFC,ifc,19-Jul-2018: IFC Risk Management US$233.17m [IFC project 37673],True
+N000415,WINNERGY FOR RENEWABLE ENERGY PROJECTS S.A.E.,EG,IFC,ifc,20-Jul-2017: IFC Risk Management US$21.5m [IFC project 37713],True
+N001389,NGONYE POWER COMPANY LIMITED,ZM,IFC,ifc,20-Dec-2017: IFC Risk Management US$14.5m [IFC project 37811],True
+N000785,INSTA PRODUCTS (EPZ) LTD,KE,IFC,ifc,03-May-2016: IFC Loan US$3.5m [IFC project 37870],True
+N000084,SOCIETE INDUSTRIELLE MODERNE DES PLASTIQUES AFRICAINS SA,CI,IFC,ifc,15-Jun-2016: IFC Loan US$16.73m [IFC project 38053],True
+N001269,ASCENDIS HEALTH LIMITED,ZA,IFC,ifc,04-May-2016: IFC Equity US$30.0m [IFC project 38257],True
+N001233,Kioo Ltd,TZ,IFC,ifc,05-Jun-2017: IFC Loan US$21.0m [IFC project 38664],True
+N001384,BANGWEULU POWER COMPANY LIMITED,ZM,IFC,ifc,16-Feb-2017: IFC Risk Management US$17.0m [IFC project 38685],True
+N001191,POLYKROME SA,SN,IFC,ifc,05-Jun-2018: IFC Loan US$5.84m [IFC project 38748],True
+N001234,MOBISOL GMBH,TZ,IFC,ifc,11-Nov-2016: IFC Equity US$5.94m [IFC project 38784],True
+N001193,SCALING SOLAR SENEGAL,SN,IFC,ifc,04-Apr-2019: IFC Risk Management US$7.67m [IFC project 38959],True
+N001276,C.L.N. – COILS LAMIERE NASTRI S.P.A.,ZA,IFC,ifc,31-Oct-2018: IFC Loan US$55.59m [IFC project 38988],True
+N001271,BMW (SOUTH AFRICA) (PTY) LTD,ZA,IFC,ifc,01-Jun-2017: IFC Loan US$150.0m [IFC project 39024],True
+N000063,ATINKOU S.A.,CI,IFC,ifc,10-Jan-2020: IFC Risk Management US$134.62m [IFC project 39096],True
+N001284,CompanyName Pending,ZA,IFC,ifc,08-Jun-2020: IFC Guarantee US$193.51m [IFC project 39138],True
+N001025,ENGEE PET MANUFACTURING COMPANY NIGERIA LIMITED,NG,IFC,ifc,19-Jun-2020: IFC Loan US$24.0m [IFC project 39713],True
+N000373,SP ENERGY (EGYPT) SAE,EG,IFC,ifc,20-Jul-2017: IFC Risk Management US$24.0m [IFC project 39728],True
+N000152,ALSUBH SOLAR POWER S.A.E,EG,IFC,ifc,20-Jul-2017: IFC Risk Management US$22.0m [IFC project 39729],True
+F005947,Africa's Talking,KE,IFC,ifc,07-Dec-2017: IFC Equity US$6.0m [IFC project 39771],True
+N001281,CITY OF EKURHULENI,ZA,IFC,ifc,15-Jun-2017: IFC Loan US$50.0m [IFC project 39961],True
+N000381,SunRise Energy S.A.E,EG,IFC,ifc,20-Jul-2017: IFC Risk Management US$22.0m [IFC project 39995],True
+N000347,RISING SUN ENERGY S.A.E.,EG,IFC,ifc,20-Jul-2017: IFC Risk Management US$22.0m [IFC project 39997],True
+N000161,ARINNA SOLAR POWER SAE,EG,IFC,ifc,20-Jul-2017: IFC Risk Management US$15.5m [IFC project 40019],True
+N000407,VINAVIL EGYPT FOR CHEMICALS SAE,EG,IFC,ifc,22-Mar-2018: IFC Loan US$15.4m [IFC project 40047],True
+N001227,ONE TECH HOLDING,TN,IFC,ifc,29-Jun-2020: IFC Loan US$25.01m [IFC project 40130],True
+N000174,BOO IPH FOR WIND POWER S.A.E,EG,IFC,ifc,12-Jun-2019: IFC Risk Management US$103.1m [IFC project 40137],True
+N001236,PYRAMID PHARMA LIMITED,TZ,IFC,ifc,29-Mar-2018: IFC Equity US$7.5m [IFC project 40237],True
+N000246,GLOBAL TRONICS FOR ELECTRONICS S.A.E,EG,IFC,ifc,18-Dec-2019: IFC Equity US$10.0m [IFC project 40384],True
+N000254,HORUS SOLAR ENERGY SAE,EG,IFC,ifc,29-Sep-2017: IFC Risk Management US$20.0m [IFC project 40386],True
+N000164,ATEN SOLAR ENERGY SAE,EG,IFC,ifc,29-Sep-2017: IFC Risk Management US$20.0m [IFC project 40390],True
+N001087,ND REFINERIES LIMITED,NG,IFC,ifc,15-May-2020: IFC Loan US$35.0m [IFC project 40755],True
+N000211,EGYPTIAN FERTILIZERS CO. S.A.E,EG,IFC,ifc,30-Apr-2018: IFC Loan US$57.15m [IFC project 41098],True
+N000440,ASONHA ENERGIE SA,GA,IFC,ifc,17-Jun-2021: IFC Risk Management US$48.73m [IFC project 41172],True
+N001239,AGRO MANAGEMENT (UGANDA) LIMITED,UG,IFC,ifc,18-Oct-1995: IFC Loan US$1.0m [IFC project 4120],True
+N000334,PASABAHCE EGYPT GLASS MANUFACTURING S.A.E,EG,IFC,ifc,18-Jun-2020: IFC Loan US$30.0m [IFC project 41279],True
+N001311,INCA PORTFOLIO MANAGERS (PTY) LTD,ZA,IFC,ifc,nan: IFC  US$nanm [IFC project 41382],True
+N000134,ABYDOS SOLAR POWER COMPANY,EG,IFC,ifc,10-Nov-2022: IFC Risk Management US$105.0m [IFC project 41727],True
+N001067,KOBO360 INC,NG,IFC,ifc,23-Oct-2018: IFC Equity US$3.0m [IFC project 41760],True
+N000908,REGION OF CASABLANCA - SETTAT,MA,IFC,ifc,13-Nov-2019: IFC Loan US$58.0m [IFC project 41818],True
+N000607,NEW CRYSTAL HEALTHCARE SERVICES LIMITED,GH,IFC,ifc,10-Oct-2019: IFC Loan US$2.5m [IFC project 41966],True
+N000933,CARRIERES ET CHAUX DU MALI SA,ML,IFC,ifc,18-Jun-2020: IFC Risk Management US$5.22m [IFC project 42410],True
+N001201,TILEMASTER INVESTMENT LIMITED,SN,IFC,ifc,06-Apr-2020: IFC Loan US$142.0m [IFC project 42507],True
+N000641,RIDER IRON AND STEEL GHANA LIMITED,GH,IFC,ifc,17-Jun-2020: IFC Loan US$12.0m [IFC project 42860],True
+N000907,REGION FES MEKNES,MA,IFC,ifc,31-Jul-2020: IFC Loan US$35.0m [IFC project 42982],True
+N000755,BLUE NILE ROLLING MILLS LTD,KE,IFC,ifc,02-Nov-2020: IFC Loan US$8.0m [IFC project 43002],True
+N001222,KAIROUAN SOLAR PLANT S.A.R.L,TN,IFC,ifc,22-Dec-2022: IFC Risk Management US$18.7m [IFC project 43011],True
+N000961,CENTRAL TERMICA DE TEMANE SA,MZ,IFC,ifc,28-Jan-2021: IFC Risk Management US$104.0m [IFC project 43099],True
+N000615,NYAHO HEALTHCARE LIMITED,GH,IFC,ifc,06-Apr-2020: IFC Loan US$5.2m [IFC project 43161],True
+F001852,Zener SA,TG,IFC,ifc,21-Jun-2022: IFC Loan US$8.66m [IFC project 43339],True
+N001013,DAYBREAK POWER SOLUTIONS LIMITED,NG,IFC,ifc,28-Jun-2021: IFC Loan US$10.0m [IFC project 43623],True
+N001166,INTELVISION LTD,SC,IFC,ifc,16-Mar-2021: IFC Loan US$10.0m [IFC project 43718],True
+N000022,PARABO SAS,BJ,IFC,ifc,10-Oct-2025: IFC Risk Management US$11.17m [IFC project 43792],True
+N000799,LEXO ENERGY LTD,KE,IFC,ifc,01-Jun-2022: IFC Loan US$9.38m [IFC project 43838],True
+N000915,UNI CONFORT MAROC DOLIDOL,MA,IFC,ifc,29-Jun-2021: IFC Loan US$30.48m [IFC project 43869],True
+N001242,CIEL HEALTHCARE LIMITED,UG,IFC,ifc,29-Jun-2020: IFC Loan US$4.0m [IFC project 44074],True
+N001387,IHS ZAMBIA LIMITED,ZM,IFC,ifc,18-Dec-2020: IFC Loan US$75.0m [IFC project 44235],True
+N000431,GLOBAL PARTNERSHIP FOR ETHIOPIA B.V.,ET,IFC,ifc,12-Jan-2023: IFC Equity US$160.0m [IFC project 44591],True
+N001081,MOOVE AFRICA B.V.,NG,IFC,ifc,14-Jun-2021: IFC Risk Management US$10.45m [IFC project 44596],True
+N000030,SELEBI PHIKWE SOLAR PROPRIETARY LIMITED,BW,IFC,ifc,03-Aug-2023: IFC Risk Management US$20.0m [IFC project 44613],True
+N001317,LENMED INVESTMENTS LTD,ZA,IFC,ifc,16-Feb-2023: IFC Equity US$28.0m [IFC project 44636],True
+N001211,SOCIETE HOLDING TOGOLAISE DES COMMUNICATIONS ELECTRONIQUES,TG,IFC,ifc,06-Aug-2021: IFC Loan US$59.51m [IFC project 44666],True
+N000037,B.B. Energy Group Holding Ltd,CD,IFC,ifc,nan: IFC  US$nanm [IFC project 44749],True
+F015524,Sodigaz APC,BF,IFC,ifc,03-Jun-2022: IFC Loan US$8.99m [IFC project 45082],True
+N000437,Safaricom Telecommunications Ethiopia,ET,IFC,ifc,12-Jan-2023: IFC Loan US$100.0m [IFC project 45197],True
+N000090,BOCOM PETROLEUM SA,CM,IFC,ifc,16-Jun-2022: IFC Loan US$28.74m [IFC project 45530],True
+F008167,Congo Energy,CD,IFC,ifc,29-Jun-2023: IFC Equity US$5.0m [IFC project 45543],True
+N001144,TradeDepot,NG,IFC,ifc,25-Jun-2021: IFC Equity US$10.0m [IFC project 45601],True
+N000750,ATLAS TOWER KENYA LIMITED,KE,IFC,ifc,17-Dec-2021: IFC Loan US$13.64m [IFC project 45720],True
+N000992,BERGMAN INDUSTRIES LIMITED,NG,IFC,ifc,23-Jun-2022: IFC Loan US$5.9m [IFC project 45757],True
+N000154,AMUNET WIND POWER COMPANY SAE,EG,IFC,ifc,10-Nov-2022: IFC Risk Management US$95.0m [IFC project 45837],True
+N001232,KAMAL STEELS LTD,TZ,IFC,ifc,29-Sep-2023: IFC Loan US$6.0m [IFC project 46058],True
+N000942,YARA OIL SA,ML,IFC,ifc,07-May-2024: IFC Loan US$6.54m [IFC project 46103],True
+N000448,ACCRA MEDICAL CENTRE LIMITED,GH,IFC,ifc,22-Dec-2022: IFC Loan US$5.73m [IFC project 46180],True
+N000072,FCTC EPT,CI,IFC,ifc,23-Jun-2023: IFC Loan US$55.53m [IFC project 46344],True
+N000073,Infinity Power Holding B.V,CI,IFC,ifc,nan: IFC  US$nanm [IFC project 46370],True
+F027179,Sonatel,SN,IFC,ifc,12-Dec-2023: IFC Loan US$81.87m [IFC project 46485],True
+N000901,OCP S.A.,MA,IFC,ifc,16-Mar-2023: IFC Loan US$106.09m [IFC project 46531],True
+N000042,EASTCASTLE INFRASTRUCTURE DRC S.R.L.U.,CD,IFC,ifc,31-Mar-2023: IFC Loan US$30.0m [IFC project 46563],True
+N000519,DTRT APPAREL MAURITIUS LTD,GH,IFC,ifc,29-Jun-2022: IFC Loan US$4.0m [IFC project 46656],True
+N001255,"SAMASOURCE IMPACT SOURCING, INC.",UG,IFC,ifc,nan: IFC  US$nanm [IFC project 47109],True
+N000438,"SHANDONG ZHAOWEI STEEL TOWER CO., LTD.",ET,IFC,ifc,nan: IFC  US$nanm [IFC project 47330],True
+N000270,KANDIL STEEL,EG,IFC,ifc,14-Jul-2023: IFC Loan US$25.0m [IFC project 47399],True
+N000379,SUEZ CANAL CONTAINER TERMINAL,EG,IFC,ifc,01-Dec-2023: IFC Risk Management US$177.0m [IFC project 47505],True
+N001053,HUSK POWER ENERGY SYSTEMS NIGERIA LIMITED,NG,IFC,ifc,14-Nov-2024: IFC Loan US$2.5m [IFC project 47529],True
+N000953,TILEMASTER INVESTMENT LIMITED,MU,IFC,ifc,25-May-2023: IFC Loan US$169.14m [IFC project 47577],True
+N001268,ARCELORMITTAL SOUTH AFRICA,ZA,IFC,ifc,15-Dec-2022: IFC Loan US$3115.0m [IFC project 47720],True
+N001208,"CHARLES KOMAR & SONS, INC.",TG,IFC,ifc,20-Dec-2023: IFC Loan US$7.5m [IFC project 48019],True
+N000958,CENTRAL ELECTRICA DA NAMAACHA S.A.,MZ,IFC,ifc,01-Aug-2025: IFC Risk Management US$33.0m [IFC project 48180],True
+N000350,Safaga Terminal Operating Company SAE,EG,IFC,ifc,11-Nov-2025: IFC Risk Management US$54.0m [IFC project 48312],True
+N000020,Benin Terminal,BJ,IFC,ifc,26-Jun-2024: IFC Loan US$21.7m [IFC project 48522],True
+N000830,Royal Apparel Group of Companies,KE,IFC,ifc,17-Dec-2024: IFC Loan US$10.0m [IFC project 48528],True
+N001169,MACCEM Industries (SL) Limited,SL,IFC,ifc,24-Jun-2025: IFC Loan US$12.0m [IFC project 48623],True
+N000144,Alcazar Energy Management Services L.L.C-FZ,EG,IFC,ifc,nan: IFC  US$nanm [IFC project 48684],True
+N000477,B5 Plus Limited,GH,IFC,ifc,22-Nov-2024: IFC Loan US$50.0m [IFC project 48886],True
+N000667,Solar For Industries LTD,GH,IFC,ifc,21-Dec-2023: IFC Loan US$40.0m [IFC project 49124],True
+N000873,Building Logistics S.A,MA,IFC,ifc,19-Jul-2024: IFC Equity US$36.65m [IFC project 49140],True
+N000963,GLOBELEQ AFRICA HOLDINGS LIMITED,MZ,IFC,ifc,nan: IFC  US$nanm [IFC project 49149],True
+N000425,AMEA Power Aysha Wind One Plc,ET,IFC,ifc,nan: IFC  US$nanm [IFC project 49251],True
+N000258,Indorama Misr Fertilizers S.A.E.,EG,IFC,ifc,06-Nov-2026: IFC  US$nanm [IFC project 49554],True
+N000029,Mmadinare Solar Proprietary Limited,BW,IFC,ifc,30-Sep-2024: IFC Risk Management US$20.0m [IFC project 49569],True
+N000937,Orange Mali,ML,IFC,ifc,30-Jun-2025: IFC Loan US$79.29m [IFC project 49673],True
+N000816,Orpower Twenty Two Limited,KE,IFC,ifc,23-Jan-2026: IFC Risk Management US$30.76m [IFC project 49972],True
+N001396,"Stone One Holdings Limited, Zimbabwe",ZW,IFC,ifc,14-Jun-1995: IFC Loan US$1.5m [IFC project 4999],True
+N000511,Continental Blue Investment Ghana Limited,GH,IFC,ifc,24-Nov-2025: IFC Loan US$20.0m [IFC project 50039],True
+N001046,Havenhill Synergy Ltd,NG,IFC,ifc,nan: IFC  US$nanm [IFC project 50117],True
+N001106,PriVida Power Limited,NG,IFC,ifc,11-Feb-2026: IFC Loan US$7.45m [IFC project 50119],True
+N001009,CSCHEM Limited,NG,IFC,ifc,12-Jun-2026: IFC  US$26.0m [IFC project 50266],True
+N000133,"Abydos for Renewable Energy, SAE",EG,IFC,ifc,26-Sep-2025: IFC Risk Management US$355.0m [IFC project 50309],True
+N001177,ContourGlobal Cap des Biches Senegal SARL,SN,IFC,ifc,nan: IFC  US$nanm [IFC project 50638],True
+N000869,AL AMANA MICROFINANCE,MA,IFC,ifc,nan: IFC  US$nanm [IFC project 508073],True
+N001127,Sosai Renewable Energies Company Limited,NG,IFC,ifc,nan: IFC  US$nanm [IFC project 50845],True
+N001104,Prado Power Limited,NG,IFC,ifc,12-Feb-2026: IFC Loan US$4.6m [IFC project 50862],True
+N001150,Virtuitis Solaris Limited,NG,IFC,ifc,14-Apr-2026: IFC Loan US$8.83m [IFC project 50901],True
+N001130,STARTIMES SMART ENERGY NIG LTD,NG,IFC,ifc,30-Jan-2026: IFC Loan US$10.0m [IFC project 51065],True
+N001012,Darway Coast Nig Ltd.,NG,IFC,ifc,30-Jan-2026: IFC Loan US$10.0m [IFC project 51085],True
+N001042,GVE PROJECTS LTD,NG,IFC,ifc,14-Apr-2026: IFC Loan US$5.52m [IFC project 51222],True
+N001073,Maskh Nigeria Limited,NG,IFC,ifc,nan: IFC  US$nanm [IFC project 51454],True
+N001218,Gafsa Solar Plant,TN,IFC,ifc,28-Oct-2026: IFC Risk Management US$35.98m [IFC project 51661],True
+N001215,El Khobna Solar Plant,TN,IFC,ifc,28-Oct-2026: IFC Risk Management US$73.59m [IFC project 51663],True
+N001225,Menzel Habib Parc Solaire SARL,TN,IFC,ifc,15-Jun-2026: IFC Risk Management US$43.91m [IFC project 51664],True
+N000944,Istithmar Green Energy (IGE),MR,IFC,ifc,nan: IFC  US$nanm [IFC project 51829],True
+N000424,Allied Chemicals Share Company,ET,IFC,ifc,04-Sep-2026: IFC Loan US$11.0m [IFC project 51874],True
+N001256,"STAR DTV (UGANDA) CO., LTD",UG,IFC,ifc,nan: IFC  US$nanm [IFC project 51911],True
+N001021,Eauxwell Nigeria Limited,NG,IFC,ifc,nan: IFC  US$nanm [IFC project 51962],True
+N000918,Yakeey Inc.,MA,IFC,ifc,07-Nov-2025: IFC Equity US$5.0m [IFC project 51976],True
+N001248,MOVIT PRODUCTS LIMITED,UG,IFC,ifc,nan: IFC  US$nanm [IFC project 51991],True
+N000881,Fondation Zakoura Micro Credit,MA,IFC,ifc,nan: IFC  US$nanm [IFC project 520506],True
+N000308,Nawy,EG,IFC,ifc,12-Nov-2026: IFC  US$nanm [IFC project 52194],True
+N000740,AIRTEL NETWORKS KENYA LIMITED,KE,IFC,ifc,18-Jun-2026: IFC  US$100.0m [IFC project 52401],True
+N000747,Arc Ride Limited,KE,IFC,ifc,23-Apr-2026: IFC Equity US$5.0m [IFC project 52436],True
+N001224,Marquardt GmbH,TN,IFC,ifc,07-Aug-2026: IFC Loan US$59.81m [IFC project 52467],True
+N001084,MySol Ignite,NG,IFC,ifc,nan: IFC  US$nanm [IFC project 52749],True
+N000034,AIRTEL CONGO RDC SA,CD,IFC,ifc,18-Jun-2026: IFC  US$50.0m [IFC project 52975],True
+N001086,Nayo Tropical Technology Ltd,NG,IFC,ifc,nan: IFC  US$nanm [IFC project 53059],True
+N000222,Environmental Quality Int'l,EG,IFC,ifc,nan: IFC  US$nanm [IFC project 533924],True
+N000358,Shadwan Wind Power S.A.E,EG,IFC,ifc,nan: IFC  US$nanm [IFC project 53426],True
+N000466,Antelope Company Ltd.,GH,IFC,ifc,30-Jun-1995: IFC Guarantee US$0.4m [IFC project 7052],True
+N001395,Shagelok Chemicals (Pvt) Ltd.,ZW,IFC,ifc,15-Mar-1996: IFC Loan US$1.11m [IFC project 7129],True
+N000934,GROUPEMENT DES GRANDS GARAGES DE BAMAKO,ML,IFC,ifc,15-Apr-1996: IFC Loan US$0.77m [IFC project 7176],True
+N001397,Trinidad Industries (Pty) Ltd.,ZW,IFC,ifc,04-Jun-1996: IFC Loan US$1.45m [IFC project 7273],True
+N001078,MID EAST NIGERIA LIMITED,NG,IFC,ifc,10-Apr-1996: IFC Loan US$0.13m [IFC project 7358],True
+N000148,ALEXANDRIA NATIONAL IRON & STEEL CO.,EG,IFC,ifc,18-Dec-1995: IFC Risk Management US$17.0m [IFC project 7360],True
+N000101,Notacam S.A.,CM,IFC,ifc,17-Jun-1996: IFC Loan US$0.87m [IFC project 7395],True
+F030980,Petro Ivoire,CI,IFC,ifc,17-May-1996: IFC Loan US$1.09m [IFC project 7438],True
+N000146,ALEXANDRIA CARBON BLACK CO. SAE,EG,IFC,ifc,05-Aug-1996: IFC Loan US$6.5m [IFC project 7595],True
+N001394,Lowveld Leather (PVT) Limited,ZW,IFC,ifc,25-Oct-1996: IFC Loan US$0.5m [IFC project 7688],True
+N001180,GTI DAKAR,SN,IFC,ifc,30-Jun-1997: IFC Risk Management US$16.93m [IFC project 7821],True
+N001231,Datel Tanzania Limited,TZ,IFC,ifc,30-May-1997: IFC Loan US$2.76m [IFC project 7894],True
+N001247,Kiwa II Industries Limited,UG,IFC,ifc,03-Apr-1997: IFC Loan US$0.25m [IFC project 7915],True
+N001136,TELESUPRECON NIGERIA LIMITED,NG,IFC,ifc,17-Apr-1997: IFC Loan US$0.18m [IFC project 7964],True
+N000292,"Messer Gases Dikheila Company, S.A.E.",EG,IFC,ifc,19-May-1997: IFC Loan US$5.5m [IFC project 8006],True
+N001291,Eerste River Medical Center,ZA,IFC,ifc,18-Jun-1997: IFC Equity US$0.89m [IFC project 8042],True
+N001393,Isfar (Pvt) Limited,ZW,IFC,ifc,22-Apr-1997: IFC Loan US$0.1m [IFC project 8051],True
+N000765,Deras Limited,KE,IFC,ifc,02-May-1997: IFC Loan US$1.0m [IFC project 8078],True
+N000422,Eritrea - Tesinma,ER,IFC,ifc,12-Jun-1997: IFC Loan US$0.95m [IFC project 8224],True
+N000629,Professional Technical Services Limited,GH,IFC,ifc,17-Jun-1997: IFC Loan US$0.31m [IFC project 8225],True
+N000779,Grain Bulk Handlers Limited,KE,IFC,ifc,24-Dec-1997: IFC Loan US$10.0m [IFC project 8274],True
+N001109,Radmed Diagnostic Center Limited,NG,IFC,ifc,26-Jun-1997: IFC Loan US$0.29m [IFC project 8320],True
+N001196,Senegal-Tanneries S.A.,SN,IFC,ifc,23-Dec-1997: IFC Loan US$0.4m [IFC project 8427],True
+N000940,SOCIETE INDUSTRIELLE D EMBALLAGE ET DE CONDITIONNEMENT,ML,IFC,ifc,19-Jun-1998: IFC Guarantee US$0.5m [IFC project 8474],True
+N000003,Fábrica de Bleach Corasol Limitada,AO,IFC,ifc,16-Jun-1998: IFC Loan US$0.61m [IFC project 8538],True
+N000735,AAR HEALTH SERVICES LTD,KE,IFC,ifc,22-Jan-1998: IFC Equity US$0.5m [IFC project 8632],True
+N001186,LES CIMENTS DU SAHEL SA,SN,IFC,ifc,16-Apr-1999: IFC Loan US$18.2m [IFC project 8657],True
+N000911,Settavex,MA,IFC,ifc,23-Oct-1998: IFC Loan US$14.42m [IFC project 8703],True
+N001179,Groupe Scolaire Fanaicha,SN,IFC,ifc,04-May-1998: IFC Guarantee US$0.25m [IFC project 8816],True
+N000984,Ansbby Nigeria Limited,NG,IFC,ifc,22-Jun-1998: IFC Loan US$0.1m [IFC project 8821],True
+N000848,Tsavo Power Company Limited,KE,IFC,ifc,16-Sep-1999: IFC Loan US$21.05m [IFC project 8917],True
+N000728,Groupe Scolaire Hamdallaye,GN,IFC,ifc,30-Jun-1998: IFC Guarantee US$0.1m [IFC project 8921],True
+N001391,Belvedere Nursing Home (PVT) Ltd.,ZW,IFC,ifc,11-Jun-1998: IFC Equity US$0.41m [IFC project 9031],True
+N000726,Alex Socatrag,GN,IFC,ifc,15-Jul-1998: IFC Loan US$1.3m [IFC project 9051],True
+N001386,Drilltech Engineering Services Limited,ZM,IFC,ifc,24-Jun-1998: IFC Loan US$0.35m [IFC project 9055],True
+N001392,Deraswiss Zimbabwe (Pvt) Ltd.,ZW,IFC,ifc,22-Jun-1999: IFC Loan US$0.98m [IFC project 9168],True
+N001039,GLOBAL FABRICS MANUFACTURERS LIMITED,NG,IFC,ifc,08-Feb-1999: IFC Loan US$0.32m [IFC project 9202],True
+N001280,CHEIRON HEALTH TECHNOLOGIES (PTY) LTD,ZA,IFC,ifc,29-Jun-1999: IFC Loan US$1.29m [IFC project 9402],True
+N001050,Hercules Tyres Manufacturing Nigeria Limited,NG,IFC,ifc,25-Jun-1999: IFC Loan US$1.3m [IFC project 9479],True
+N001390,Bell Medical Centers Limited,ZW,IFC,ifc,30-Jun-1999: IFC Equity US$0.75m [IFC project 9586],True
+N000802,Mabati Rolling Mills Limited,KE,IFC,ifc,02-Dec-1999: IFC Loan US$11.5m [IFC project 9619],True
+N000623,PharmaCare Industries Company Limited,GH,IFC,ifc,30-Jun-1999: IFC Loan US$0.4m [IFC project 9681],True
+N000206,E.D.F. Suez Gulf Power S.A.E.,EG,IFC,ifc,29-Dec-2000: IFC Risk Management US$48.0m [IFC project 9817],True
+F001215,Airtel Uganda,UG,IFC,ifc,22-Jun-2000: IFC Loan US$4.7m [IFC project 9924],True
+N000136,ACCESS BUILDING ENERGY SOLAR ONE,EG,Proparco,proparco,"2017-08-18: Proparco Prêt EUR 23,606,738 [Proparco PEG103101]",True
+N000960,CENTRAL TERMICA DE RESSANO GARCIA SA,MZ,Proparco,proparco,"2017-07-07: Proparco Prêt EUR 43,813,530 [Proparco PMZ103801]",True
+N000987,AZURA POWER WEST AFRICA LIMITED,NG,Proparco,proparco,"2014-11-27: Proparco Prêt EUR 28,044,872 [Proparco PNG103601]",True
+N000137,ACCESS EGYPT SOLAR ONE,EG,Proparco,proparco,"2017-08-18: Proparco Prêt EUR 23,606,738 [Proparco PEG103001]",True
+N001277,CALGRO M3 DEVELOPMENTS LTD,ZA,Proparco,proparco,"2017-10-24: Proparco Prêt EUR 25,000,000 [Proparco PZA110001]",True
+N000748,ASCENT DBH Ltd,KE,Proparco,proparco,2021-12-13: Proparco Prêt EUR nan [Proparco IKE100202],True
+N000065,BIOVEA ENERGIE,CI,Proparco,proparco,"2021-06-10: Proparco Prêt EUR 140,000,000 [Proparco PCI118501/PCI114801]",True
+N001059,INDORAMA ELEME FERTILIZER & CHEMICALS LIMITED,NG,Proparco,proparco,"2018-06-12: Proparco Prêt EUR 30,172,413 [Proparco PNG106701]",True
+N000810,MSURVEY,KE,Proparco,proparco,"2019-01-15: Proparco Prise de participation EUR 415,385 [Proparco PKE112301]",True
+N000967,Merec Industries SA,MZ,Proparco,proparco,2018-06-14: Proparco Prise de participation EUR nan [Proparco PMZ105001],True
+N001257,Sugar Corporation Of Uganda Ltd,UG,Proparco,proparco,"2018-04-24: Proparco Prêt EUR 24,404,132 [Proparco PUG103001]",True
+N000041,Congo Energy Solution Limited,CD,Proparco,proparco,"2022-01-03: Proparco Subvention EUR 25,500 [Proparco PCD102801]",True
+N000163,ASWAN SOLAR 21,EG,Proparco,proparco,"2017-10-17: Proparco Prêt EUR 23,856,919 [Proparco PEG103301]",True
+N000973,Alten Solar Power (Hardap) (Proprietary) Limited,NA,Proparco,proparco,"2018-02-28: Proparco Garantie EUR 37,000,000 [Proparco PNA100801]",True
+N000439,TURACO,ET,Proparco,proparco,"2020-02-03: Proparco Prêt EUR 9,998,182 [Proparco PET100901]",True
+N000011,Laiterie Kossam de l¿Ouest,BF,Proparco,proparco,"2023-01-10: Proparco Subvention EUR 31,000 [Proparco PBF103401]",True
+N000143,"Al Mouneer for Medical Services, S.A.E",EG,Proparco,proparco,"2023-06-14: Proparco Prêt EUR 380,000 [Proparco PEG106001 / PEG106002]",True
+N001207,ZIZ SA,TD,Proparco,proparco,"2023-08-17: Proparco Prêt EUR 1,500,000 [Proparco PTD102701]",True
+F000297,CIB,EG,Proparco,proparco,"2025-02-24: Proparco Prêt EUR 45,000,000 [Proparco CEG115501 / CEG115502]",True
+N001159,Eden Care,RW,Proparco,proparco,"2025-11-28: Proparco Prêt EUR 250,000 [Proparco PRW101002]",True
+N001168,JOLAKS,SL,Proparco,proparco,"2025-02-07: Proparco Subvention EUR 250,000 [Proparco PSL100901]",True
+N000064,AZITO ENERGIE SA,CI,Proparco,proparco,"2019-07-19: Proparco Prêt EUR 30,000,000 [Proparco PCI116301]",True
+N001240,BUJAGALI ENERGY LIMITED,UG,Proparco,proparco,"2018-06-22: Proparco Prêt EUR 31,722,589 [Proparco PUG103901]",True
+N001258,TPS UGANDA LTD,UG,Proparco,proparco,"2016-07-12: Proparco Prêt EUR 7,198,776 [Proparco PUG103201]",True
+N000760,Africa Chemist and Beauty Care Inc,KE,Proparco,proparco,"2021-12-21: Proparco Prêt EUR 10,608,204 [Proparco PKE115301]",True
+N000078,LIMAK AFRIKA SA,CI,Proparco,proparco,"2017-05-31: Proparco Prêt EUR 20,000,000 [Proparco PCI115501]",True
+N000807,Moringa School,KE,Proparco,proparco,"2021-12-14: Proparco Prêt EUR 442,008 [Proparco PKE113701 PKE113702]",True
+N000353,Sawari,EG,Proparco,proparco,"2018-11-21: Proparco Prise de participation EUR 5,000,000 [Proparco PEG104301]",True
+N001249,NETHERLAND DEVELOPMENT FINANCE COMPANY,UG,Proparco,proparco,"2017-12-07: Proparco Prise de participation EUR 10,401,743 [Proparco PUG103601]",True
+N000510,Complete Farmer,GH,Proparco,proparco,"2023-07-27: Proparco Prise de participation EUR 900,000 [Proparco PGH110601]",True
+N001178,Fleeti Holding,SN,Proparco,proparco,"2023-03-08: Proparco Prêt EUR 350,000 [Proparco PSN109302]",True
+N000015,QUADRAN BURKINA FASO (SPV emprunteuse) - développeur Qair International,BF,Proparco,proparco,"2021-08-23: Proparco Prêt EUR 9,300,000 [Proparco PBF102301]",True
+N000820,"Polythene Industries Ltd
+RAMCO  PRINTING WORKS LTD
+RAMCO PLEXUS
+PRESSMASTER AFRICA LTD",KE,Proparco,proparco,"2018-08-27: Proparco Prêt EUR 12,815,036 [Proparco PKE110801 / PKE110802 / PKE110803 / PKE110804]",True
+N001353,Shift South Proprietary Limited,ZA,Proparco,proparco,"2021-08-05: Proparco Prêt EUR 400,000 [Proparco PZA112202]",True
+N001102,Ventures Platform IV LP,NG,Proparco,proparco,"2022-07-29: Proparco Prise de participation EUR 4,900,000 [Proparco ING100401]",True
+N000343,RaSolar PV Solar Project.,EG,Proparco,proparco,"2017-10-19: Proparco Prêt EUR 21,381,605 [Proparco PEG104001]",True
+N000562,"Jetstream Global, Inc.",GH,Proparco,proparco,"2022-09-22: Proparco Prêt EUR 600,000 [Proparco PGH110201]",True
+N001190,Patisen,SN,Proparco,proparco,"2019-08-12: Proparco Prêt EUR 15,000,000 [Proparco PSN107501]",True
+N000938,Rencore Energy Limited,ML,Proparco,proparco,"2021-10-18: Proparco Subvention EUR 250,000 [Proparco PML106201]",True
+N000012,Mercy Corps Europe,BF,Proparco,proparco,"2023-05-05: Proparco Subvention EUR 1,000,000 [Proparco PBF103801]",True
+N001167,FE II Delta 1 K/S,SL,Proparco,proparco,2023-10-26: Proparco Prise de participation EUR nan [Proparco PSL100701],True
+N000924,AKTIVCO MADAGASCAR,MG,Proparco,proparco,"2023-12-22: Proparco Prêt EUR 4,295,500 [Proparco PMG107101]",True
+N000895,MC IV Pharma,MA,Proparco,proparco,"2023-02-10: Proparco Prise de participation EUR 14,500,000 [Proparco PMA114201]",True
+N000106,STE PROMO. & PARTICIP. POUR COOP.ECONOMIQUE FRANCE,CM,Proparco,proparco,"2021-02-23: Proparco Subvention EUR 150,000 [Proparco PCM113201]",True
+N000883,Groupe ODM,MA,Proparco,proparco,"2018-04-26: Proparco Prise de participation EUR 19,250,000 [Proparco PMA112101 / PMA112401 / PMA112402]",True
+N000795,KTDA POWER COMPANY LTD,KE,Proparco,proparco,"2015-12-18: Proparco Prêt EUR 13,777,900 [Proparco PKE109701]",True
+N001017,Disrupt Pharma Tech Africa Incorporated,NG,Proparco,proparco,"2021-10-25: Proparco Prêt EUR 250,000 [Proparco PNG108203
+PNG108204
+PNG108205]",True
+N001195,Scaling Solar Senegal_Touba (Kael),SN,Proparco,proparco,"2019-07-19: Proparco Prêt EUR 5,793,000 [Proparco PSN107701]",True
+N000049,Qualagric ASBL,CD,Proparco,proparco,"2023-06-28: Proparco Subvention EUR 400,000 [Proparco PCD104101]",True
+N000071,DJOLI INC.,CI,Proparco,proparco,"2025-03-20: Proparco Prêt EUR 150,000 [Proparco PCI121002]",True
+N000104,PROALU,CM,Proparco,proparco,"2025-09-10: Proparco Prêt EUR 22,867,353 [Proparco PCM114902]",True
+N000804,MMDHC,KE,Proparco,proparco,"2026-01-12: Proparco Prêt EUR 200,000 [Proparco PKE117903]",True
+N001170,SONOCO SL,SL,Proparco,proparco,2025-09-09: Proparco Prêt EUR nan [Proparco PSL101001 / PSL101002 / PSL101003],True
+N000909,Saham Pharma,MA,Proparco,proparco,"2020-03-04: Proparco Prise de participation EUR 12,965,780 [Proparco PMA112501/PMA112502]",True
+N001206,Djermaya CDEN Energy,TD,Proparco,proparco,"2021-11-30: Proparco Prêt EUR 9,300,000 [Proparco PTD102401]",True
+N001113,Rensource Holdings LLC,NG,Proparco,proparco,"2019-09-20: Proparco Prise de participation EUR 2,700,000 [Proparco PNG107001]",True
+N000442,Ciments de l'Afrique Gabon SA,GA,Proparco,proparco,"2020-12-11: Proparco Prêt EUR 23,500,000 [Proparco PGA107501]",True
+N000727,CIMAF GUINEE SA,GN,Proparco,proparco,"2019-02-26: Proparco Prêt EUR 22,000,000 [Proparco PGN102901]",True
+N000784,Ilara Health,KE,Proparco,proparco,"2022-04-14: Proparco Prêt EUR 500,000 [Proparco PKE115501/PKE115502]",True
+N001197,SENERGY PV SA,SN,Proparco,proparco,"2016-05-13: Proparco Prêt EUR 34,493,707 [Proparco PSN106801]",True
+N000856,Workpay,KE,Proparco,proparco,"2023-01-26: Proparco Prêt EUR 500,000 [Proparco PKE116003]",True
+F011211,d.light design Kenya,KE,Proparco,proparco,"2021-05-10: Proparco Prise de participation EUR 8,900,000 [Proparco PKE115101]",True
+N000643,Ghana Rubber Estates Ltd,GH,Proparco,proparco,"2014-08-08: Proparco Prêt EUR 17,500,000 [Proparco PGH107601]",True
+N000805,"Mogogosiek Tea Factory Company Ltd
+Gitugi Tea Factory Company Ltd
+Kimunye Tea Factory Company Ltd
+Imenti Tea Factory Company Ltd
+Thumaita Tea Factory Company Ltd",KE,Proparco,proparco,"2018-06-26: Proparco Prêt EUR 5,980,350 [Proparco PKE110201 / PKE110202 / PKE110203 / PKE110204 /
+PKE110205]",True
+N001077,"Metro Africa Xpress, Inc.",NG,Proparco,proparco,"2022-01-25: Proparco Prêt EUR 420,000 [Proparco PNG108302 /PNG108303]",True
+N000814,Kenya Nut Company Limited,KE,Proparco,proparco,"2020-05-28: Proparco Prêt EUR 15,859,554 [Proparco PKE113601]",True
+N000968,METORO SOLAR SPV,MZ,Proparco,proparco,"2019-10-10: Proparco Prêt EUR 18,340,211 [Proparco PMZ104501]",True
+N000819,POA International Limited,KE,Proparco,proparco,"2021-06-02: Proparco Prêt EUR 420,000 [Proparco PKE114901]",True
+N001200,TEN MERINA NDAKHAR SA,SN,Proparco,proparco,"2016-12-06: Proparco Prêt EUR 18,433,682 [Proparco PSN106901]",True
+N000329,ORCHIDIA CC,EG,Proparco,proparco,"2025-12-11: Proparco Prise de participation EUR 17,027,073 [Proparco PEG107002]",True
+N000772,EQUITY GROUP,KE,Proparco,proparco,"2025-02-10: Proparco Subvention EUR 500,000 [Proparco PKE117101 / PKE117102]",True
+N000915,UNI CONFORT MAROC DOLIDOL,MA,Proparco,proparco,"2021-12-21: Proparco Prêt EUR 6,500,000 [Proparco PMA113001]",True
+N000505,Ciments de l'Afrique Ghana S.A.,GH,Proparco,proparco,"2021-11-02: Proparco Prêt EUR 6,250,000 [Proparco PGH109801]",True
+N001174,Ciments de l'Afrique Sénégal S.A.,SN,Proparco,proparco,"2021-11-02: Proparco Prêt EUR 27,500,000 [Proparco PSN108801]",True
+N000397,THE EGYPTIAN COMPANY FOR SOLAR ENERGY DEVELOPMENT,EG,Proparco,proparco,"2017-10-17: Proparco Prêt EUR 23,856,919 [Proparco PEG103503]",True
+N001015,Daystar Power Group (Mauritius),NG,Proparco,proparco,"2020-12-08: Proparco Prise de participation EUR 4,140,000 [Proparco PNG107801/PZZ131804]",True
+N001220,GoMyCode Holding B.V.,TN,Proparco,proparco,"2022-02-20: Proparco Prise de participation EUR 950,000 [Proparco PTN114401]",True
+N000797,Lake Turkana Wind Power,KE,Proparco,proparco,"2014-03-24: Proparco Prêt EUR 50,000,000 [Proparco PKE108101]",True
+F019855,Nachtigal Hydro Power Company,CM,Proparco,proparco,"2018-11-08: Proparco Prêt EUR 16,000,000 [Proparco PCM112101]",True
+N000083,SIFCA,CI,Proparco,proparco,"2018-10-08: Proparco Prêt EUR 9,328,000 [Proparco PZZ128601]",True
+N001194,Scaling Solar Senegal_Kahone,SN,Proparco,proparco,"2019-07-18: Proparco Prêt EUR 7,009,000 [Proparco PSN107401]",True
+N000847,Tourism Promotion Services Kenya,KE,Proparco,proparco,"2015-08-24: Proparco Prêt EUR 19,047,379 [Proparco PKE107001]",True
+N000770,Elgon Healthcare Ltd,KE,Proparco,proparco,"2023-02-13: Proparco Prise de participation EUR 13,000,000 [Proparco PKE116201]",True
+N000091,Cadyst Farming S.A,CM,Proparco,proparco,"2024-02-07: Proparco Prêt EUR 13,000,000 [Proparco PCM114101]",True

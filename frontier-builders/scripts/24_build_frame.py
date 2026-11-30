@@ -140,6 +140,29 @@ for _, r in ifc.iterrows():
                   "sector": f"per IFC: {r.industry}", "funding_event": True, "funders": "IFC",
                   "funding_detail": f"{str(r.ifc_approval_date)[:11]}: IFC {r.product_line or ''} "
                                     f"US${r.total_ifc_investment_as_approved_by_boardmillion__usd}m [IFC project {r.project_number}]"})
+# Proparco (AFD open data portal)
+FR = {"Côte d'Ivoire": "CI", "Kenya": "KE", "Sénégal": "SN", "Nigéria": "NG", "Cameroun": "CM", "Afrique du Sud": "ZA",
+      "Tunisie": "TN", "Egypte": "EG", "Égypte": "EG", "Maroc": "MA", "Ghana": "GH", "Madagascar": "MG", "Bénin": "BJ", "Togo": "TG",
+      "Burkina Faso": "BF", "Mali": "ML", "Niger": "NE", "Guinée": "GN", "Mauritanie": "MR", "République démocratique du Congo": "CD",
+      "RDC": "CD", "Congo": "CG", "Gabon": "GA", "Tanzanie": "TZ", "Ouganda": "UG", "Rwanda": "RW", "Ethiopie": "ET", "Éthiopie": "ET",
+      "Zambie": "ZM", "Zimbabwe": "ZW", "Mozambique": "MZ", "Angola": "AO", "Namibie": "NA", "Botswana": "BW", "Malawi": "MW",
+      "Maurice": "MU", "Djibouti": "DJ", "Tchad": "TD", "Centrafrique": "CF", "Sierra Leone": "SL", "Liberia": "LR", "Gambie": "GM",
+      "Cap-Vert": "CV", "Algérie": "DZ", "Libye": "LY", "Soudan": "SD", "Somalie": "SO", "Comores": "KM", "Seychelles": "SC",
+      "Burundi": "BI", "Guinée-Bissau": "GW", "Lesotho": "LS", "Eswatini": "SZ"}
+if os.path.exists(J("raw", "funders", "proparco_projects.json")):
+    pp = pd.DataFrame(json.load(open(J("raw", "funders", "proparco_projects.json"))))
+    pp["iso"] = pp.pays_de_realisation.map(FR)
+    pp = pp[pp.iso.notna() & pp.nom_du_client.notna()]
+    PP_STEM = re.compile(r"energ|t[ée]l[ée]com|num[ée]rique|digital|industrie|sant[ée]", re.I)
+    PP_NOT = re.compile(r"h[oô]pital|clinique|clinic|hospital|[ée]cole|universit|banque|bank|fonds|fund", re.I)
+    for _, r in pp.iterrows():
+        sec = str(r.secteur_s_concerne_s_par_le_projet)
+        stem = bool(PP_STEM.search(sec)) and not PP_NOT.search(str(r.nom_du_client))
+        extra.append({"firm_name": r.nom_du_client, "country": r.iso, "source": "proparco" if stem else "proparco_funder_only",
+                      "sector": f"per Proparco: {sec}", "funding_event": True, "funders": "Proparco",
+                      "funding_detail": f"{r.date_de_signature}: Proparco {r.type_de_financement_1 or ''} "
+                                        f"EUR {r.montant_du_financement_en_euro:,.0f} [Proparco {r.id_concours}]"})
+
 ex = pd.DataFrame(extra)
 ex["firm_key"] = ex.firm_name.map(norm)
 ex = ex[ex.firm_key.str.len() >= 2]
@@ -161,7 +184,7 @@ def match(cc, key):
 
 ex["firm_id"] = [match(c, k) for c, k in zip(ex.country, ex.firm_key)]
 # rows with no Overture match: group by (country, key) into new firms; IFC funder-only rows never create firms
-unmatched = ex[ex.firm_id.isna() & (ex.source != "ifc_funder_only")]
+unmatched = ex[ex.firm_id.isna() & ~ex.source.isin(["ifc_funder_only", "proparco_funder_only"])]
 for (cc, key), g in unmatched.groupby(["country", "firm_key"]):
     fid = "N" + str(len(new_rows)).zfill(6)
     new_rows[fid] = {"firm_id": fid, "firm_name": g.firm_name.iloc[0], "country": cc, "firm_key": key,
@@ -173,7 +196,7 @@ ex = ex[ex.firm_id.notna()]
 
 # ---------------------------------------------------------------- aggregate evidence per firm
 agg = ex.groupby("firm_id").agg(
-    extra_sources=("source", lambda s: "|".join(sorted(set(x for x in s if x != "ifc_funder_only") | ({"ifc"} if (s == "ifc_funder_only").any() else set())))),
+    extra_sources=("source", lambda s: "|".join(sorted(set(x.replace("_funder_only", "") for x in s)))),
     funders=("funders", lambda s: "|".join(sorted(set("|".join(s.dropna()).split("|")) - {""}))),
     funding_record=("funding_event", lambda s: bool(s.fillna(False).any())),
     funding_details=("funding_detail", lambda s: " ;; ".join(s.dropna().unique()[:8])),
@@ -197,6 +220,8 @@ for c in ["funding_record", "closure_event"]:
 ws = None
 if os.path.exists(J("clean", "website_status.parquet")):
     ws = pd.read_parquet(J("clean", "website_status.parquet")).drop_duplicates("website")
+    # a refusal by this session's egress proxy says nothing about the site (D-038)
+    ws.loc[ws.error.fillna("").str.contains("ProxyError"), "web_status"] = "unchecked (proxy refused)"
     frame = frame.merge(ws[["website", "web_status", "web_checked"]], on="website", how="left")
 else:
     frame["web_status"], frame["web_checked"] = None, None
@@ -237,7 +262,7 @@ frame["evidence_score"] = (
     2 * (frame.n_sources - 1).clip(lower=0) + frame.website.notna() * 1 + frame.max_confidence.fillna(0.5)
     + frame.funding_record * 1 + frame.selection_basis.eq("category") * 1 + frame.n_locations.fillna(1).gt(1) * 0.5
     + frame.status.eq("active (evidence)") * 1 - frame.clinical_lab.fillna(False).astype(bool) * 0.5)
-frame["non_overture_evidence"] = frame.sources.str.contains("wikidata|disrupt_africa|ghana_funded_list|ifc|nca_register")
+frame["non_overture_evidence"] = frame.sources.str.contains("wikidata|disrupt_africa|ghana_funded_list|ifc|proparco|nca_register")
 frame = frame.sort_values(["non_overture_evidence", "evidence_score"], ascending=False)
 frame["africa_rank"] = range(1, len(frame) + 1)
 frame["in_africa_20k"] = frame.africa_rank <= TARGET_AFRICA
@@ -257,7 +282,7 @@ frame[frame.in_africa_20k][COLS].to_csv(J("coded", "stem_firms_africa_20k.csv"),
 fl = ex[ex.funders.fillna("").ne("")][["firm_id", "funders", "source", "funding_detail"]].copy()
 fl["funder"] = fl.funders.str.split("|")
 fl = fl.explode("funder")
-fl["source"] = fl.source.replace({"ifc_funder_only": "ifc"})
+fl["source"] = fl.source.str.replace("_funder_only", "", regex=False)
 fl = fl.merge(frame[["firm_id", "firm_name", "country", "in_africa_20k"]], on="firm_id")
 fl = fl[["firm_id", "firm_name", "country", "funder", "source", "funding_detail", "in_africa_20k"]].drop_duplicates(["firm_id", "funder", "source"])
 fl.to_csv(J("coded", "stem_firm_funders.csv"), index=False)
