@@ -129,3 +129,59 @@ ct = pd.crosstab(e.status, e.status_final, margins=True)
 ct.to_csv(os.path.join(T, "websearch_full_status_change.csv"))
 print(ct.to_string())
 print(pd.crosstab(e.sector, e.stem_final, margins=True).to_string())
+
+# possible duplicate firms: the frame's name matching missed some (e.g. "SMSGH" = Hubtel).
+# Flag pairs that share a website domain, or whose evidence URLs share the firm's own domain,
+# or whose names are near-identical. For review only; nothing is merged automatically.
+from rapidfuzz import fuzz
+
+dom = lambda u: re.sub(r"^www\.", "", re.sub(r"^https?://", "", u.strip().lower()).split("/")[0])
+SOCIAL = re.compile(r"facebook|instagram|linktr|twitter|x\.com|youtube|tiktok|wa\.me|google|business\.site|jiji|"
+                    r"linkedin|paystack|wixsite|blogspot|wordpress\.com|nca\.org|fdaghana|ifc\.org|wikipedia|"
+                    r"wikidata|nca\.org\.gh", re.I)
+norm = lambda s: re.sub(r"\b(ltd|limited|ghana|gh|company|co|group|services?|solutions?|enterprise|technolog\w*)\b",
+                        "", re.sub(r"[^a-z0-9 ]", " ", s.lower())).split()
+rows = []
+d = e[["firm_id", "firm_name", "website", "ws_evidence_urls", "ws_identity_confirmed"]].copy()
+d["site"] = d.website.map(lambda u: dom(u) if u and not SOCIAL.search(u) else "")
+by_site = d[d.site.ne("")].groupby("site").firm_id.apply(list)
+for s, ids in by_site.items():
+    for i in range(1, len(ids)):
+        rows.append((ids[0], ids[i], "same website: " + s))
+names = {f: " ".join(norm(n)) for f, n in zip(d.firm_id, d.firm_name)}
+ids = [f for f in d.firm_id if len(names[f]) >= 4]
+for i, a in enumerate(ids):
+    for b in ids[i + 1:]:
+        if fuzz.ratio(names[a], names[b]) >= 92 or names[a].replace(" ", "") == names[b].replace(" ", ""):
+            rows.append((a, b, f"near-identical name: {names[a]} / {names[b]}"))
+        else:
+            ta, tb = names[a].split(), names[b].split()
+            short, long_ = (ta, tb) if len(ta) <= len(tb) else (tb, ta)
+            if long_[:len(short)] == short and len("".join(short)) >= 6:
+                rows.append((a, b, f"name is a prefix: {' '.join(short)} / {' '.join(long_)}"))
+# a firm's own website cited as evidence for another confirmed firm (renames such as SMSGH -> Hubtel)
+site_of = d[d.site.ne("")].set_index("site").firm_id
+for f, urls, idc in zip(d.firm_id, d.ws_evidence_urls, d.ws_identity_confirmed):
+    if idc != "yes":
+        continue
+    for u in set(dom(x) for x in urls.split() if x.startswith("http")):
+        if u in site_of.index:
+            for g_id in ([site_of[u]] if isinstance(site_of[u], str) else list(site_of[u])):
+                if g_id != f:
+                    rows.append((g_id, f, "own website cited as evidence: " + u))
+# renames stated by the researcher: "rebranded as X", "formerly X", "now trades as X"
+first_tok = {}
+for f in ids:
+    first_tok.setdefault(names[f].replace(" ", ""), []).append(f)
+txt = dict(zip(e.firm_id, e.ws_activity + " " + e.ws_notes))
+for f, t in txt.items():
+    for m in re.finditer(r"(?:rebrand\w*|renamed|formerly|now trades as|now known as|trades as)\s+(?:as\s+|to\s+)?([A-Za-z0-9][\w&-]+)", t, re.I):
+        for g_id in first_tok.get(" ".join(norm(m.group(1))).replace(" ", ""), []):
+            if g_id != f:
+                rows.append((f, g_id, "rename noted: " + m.group(0)[:60]))
+dup = pd.DataFrame(rows, columns=["firm_id_a", "firm_id_b", "reason"]).drop_duplicates(["firm_id_a", "firm_id_b"])
+nm = d.set_index("firm_id").firm_name
+dup["name_a"], dup["name_b"] = dup.firm_id_a.map(nm), dup.firm_id_b.map(nm)
+dup.to_csv(os.path.join(FULL, "possible_duplicates.csv"), index=False)
+print("possible duplicate pairs:", len(dup))
+print(dup[["name_a", "name_b", "reason"]].to_string(index=False))

@@ -1,0 +1,18 @@
+firm_id_a,firm_id_b,reason,name_a,name_b
+F005067,F015821,name is a prefix: vodafone / vodafone headquarters,Vodafone,Vodafone Ghana Headquarters
+N000396,F017617,name is a prefix: 3d wireless / 3d wireless plus,3D Wireless Plus Limited,3D Wireless Services
+N000410,N000409,near-identical name: appsnmobile / apps n mobile,AppsNmobile Solutions,APPS N MOBILE SOLUTION LTD
+N000541,N000542,near-identical name: super tech stl / supertech stl,Super Tech (STL) Limited,SUPERTECH (STL)LTD
+N000569,N000570,name is a prefix: yemaachi / yemaachi biotech,Yemaachi,Yemaachi Biotech
+N000452,F021004,name is a prefix: future / future today,Future Technology Solution,Future Technology Solutions Today
+N000452,F009161,name is a prefix: future / future construction engineering,Future Technology Solution,Future Construction & Engineering
+F001913,F027024,name is a prefix: mantrac / mantrac crc,Mantrac Ghana,Mantrac Ghana CRC
+F018375,F011905,near-identical name: link network / ilink network,Ghana Link Network Services Ltd.,iLink Network Technology
+F002454,F002498,near-identical name: metropolis labs blood test diagnostic centre in tema / metropolis labs blood test diagnostic centre in kumasi,Metropolis Labs | Blood Test & Diagnostic Centre in Tema,Metropolis Labs | Blood Test & Diagnostic Centre in Kumasi
+F002454,F000735,name is a prefix: metropolis / metropolis labs blood test diagnostic centre in tema,Metropolis Labs | Blood Test & Diagnostic Centre in Tema,Metropolis Ghana
+F002498,F000735,name is a prefix: metropolis / metropolis labs blood test diagnostic centre in kumasi,Metropolis Labs | Blood Test & Diagnostic Centre in Kumasi,Metropolis Ghana
+F015571,F027105,near-identical name: gloworld / glo world,GloWorld Ghana,GLO World
+F005961,N000523,own website cited as evidence: mtn.com.gh,MTN Ghana,SCANCOM LIMITED
+F005067,F025321,rename noted: rebranded Telecel,Vodafone,Telecel Ghana
+N000533,F024593,rename noted: Rebranded as Hubtel,SMSGH,Hubtel
+F015831,N000423,rename noted: formerly BusyInternet,Busy Networks Ghana Limited,BusyInternet
