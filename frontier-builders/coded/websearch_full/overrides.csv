@@ -1,0 +1,2 @@
+firm_id,field,value,reason
+F022467,status,unknown,"site redirects to a bare IP address; not clearly dead (researcher flag, batch 05)"
