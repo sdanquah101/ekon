@@ -74,3 +74,5 @@ Not used: BII investment database (HTTP 403 to this client); Crunchbase, F6S, An
 
 ## Status (30 Nov 2026)
 Built: Ghana 1,004; Africa-wide 20,000 from 46,439. Precision about 80% excluding unclear (round 3). See `results_report.md` section 7c.
+
+Web-search enrichment of all 1,004 Ghana firms done (D-043): see `results_report.md` section 7e and `coded/stem_firms_ghana_enriched.csv`.

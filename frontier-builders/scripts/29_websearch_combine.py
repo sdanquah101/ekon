@@ -125,6 +125,9 @@ y.update({"harmonised_" + k: v for k, v in log.items()})
 T = os.path.join(ROOT, "outputs", "tables")
 pd.Series(y).to_csv(os.path.join(T, "websearch_full_yield.csv"), header=["value"])
 print(pd.Series(y).to_string())
+fund = e[e.funding_any.eq("yes")][["firm_id", "firm_name", "ws_sector_found", "funders_all", "ws_funding_events",
+                                    "funding_details", "status_final"]]
+fund.to_csv(os.path.join(T, "websearch_full_funded_firms.csv"), index=False)
 ct = pd.crosstab(e.status, e.status_final, margins=True)
 ct.to_csv(os.path.join(T, "websearch_full_status_change.csv"))
 print(ct.to_string())

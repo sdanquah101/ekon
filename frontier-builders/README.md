@@ -43,6 +43,9 @@ python -I scripts/25_ghana_registers.py      # NCA registers
 python -I scripts/24_build_frame.py          # merge, funders, status, curated lists
 python -I scripts/26_website_status.py       # website liveness, then rerun 24
 python -I scripts/27_frame_qa_sample.py draw # precision sample (QA_SEED, QA_N, QA_FILE)
+python -I scripts/28_websearch_pilot.py      # web-search pilot: combine, yield, spot-check
+python -I scripts/29_websearch_combine.py    # web-search full run: combine, harmonise, merge into Ghana list
+python -I scripts/30_websearch_spotcheck.py  # second-reader check of 40 cited URLs
 ```
 
 WGND 2.0 files come from Harvard Dataverse (doi:10.7910/DVN/MSEGSJ): `name-gender-code`, `name-gender-code_langexp`, `name-gender_nocode`, `code-langcode`, saved as CSV under `raw/wgnd/`.
@@ -61,6 +64,7 @@ WGND 2.0 files come from Harvard Dataverse (doi:10.7910/DVN/MSEGSJ): `name-gende
 | I Indicator audit | Coded by coder A for 32 documents; second human coder pending |
 | F step 1 Funded-startup lists | Ghana 2021-2026 and Africa-wide Jan 2023 – Jul 2024 built (firms only); founder coding not started |
 | STEM firm frame | Ghana 1,004 firms; Africa-wide 20,000 of 46,439; funders and status where public; precision about 80% (D-028 to D-041) |
+| Ghana web-search enrichment | All 1,004 firms researched: 576 found, 91 with a funding record, dated status for 342; 19 possible duplicates to review (D-042 to D-045) |
 | F (steps 2-7), G, H, J, K Constructed datasets, survey, programme records | Templates and codebook only; need human coders, ethics approval and fieldwork |
 | Gender validation | Samples drawn; hand-checking not done (D-013) |
 

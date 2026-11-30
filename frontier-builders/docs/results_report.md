@@ -252,6 +252,43 @@ Protocol: `websearch_pilot_protocol.md`. Random sample of 100 firms from the Gha
 - Nearly half the Ghana list has no web footprint. These firms should be flagged as low-evidence rather than dropped, since a map listing is still evidence of a place of business.
 - The four researchers treated website copyright years differently. One coded them "likely active"; the others did not. A full run needs that rule fixed in advance: copyright year alone = "likely active", and never "active".
 
+## 7e. Ghana web-search enrichment: full run (all 1,004 firms)
+
+Rules as in the pilot (`coded/websearch_full/INSTRUCTIONS.md`), with the copyright rule fixed in advance and a per-batch search budget. Combined and harmonised by `scripts/29_websearch_combine.py` (D-043). Outputs:
+- `coded/websearch_full/results_all.csv`: one row per firm, with raw and harmonised codes.
+- `coded/stem_firms_ghana_enriched.csv`: the Ghana list plus `ws_*` columns, `funders_all`, `funding_any`, `status_final` and `stem_final`.
+- `outputs/tables/websearch_full_yield.csv`, `websearch_full_status_change.csv`, `websearch_full_funded_firms.csv` and `websearch_full_spotcheck.csv`.
+
+| Measure | Result |
+|---|---|
+| Firm found on the web | 576 of 1,004 (57%), plus 7 ambiguous. 421 have no web trace that names them in Ghana |
+| Found, by how the firm entered the frame | Source lists (funded-startup list, IFC, Wikidata, NCA registers): 159 of 180 (88%). Overture category: 372 of 695 (54%). Overture name rule: 45 of 129 (35%) |
+| STEM classification among found firms | 423 yes, 80 no, 73 unclear: 84% of settled cases are STEM firms, matching the frame's QA precision (about 80%) |
+| Funding | 85 firms with a funding event found by web search, 20 of them new to the frame. With the frame's own records, 91 firms (9%) have any funding record; IFC (12 firms) and FMO (4) are the most frequent named funders |
+| Dated status evidence | 342 firms |
+| Founding year | 137 firms |
+| Final status (all 1,004) | 195 active, 371 likely active, 187 likely closed, 5 closed, 246 unknown |
+| Final status (576 found firms) | 195 active, 294 likely active, 53 likely closed, 5 closed, 29 unknown |
+| Cost | 989 web searches and about 1,340 page reads (pilot included), in five waves |
+
+**Status before versus after.**
+- Of the 482 firms the frame called "active (evidence)" (a live website or recent map update), web search confirmed 124 as active on dated 2025-26 evidence, left 340 as likely active, and found 18 likely closed.
+- Of the 488 "unknown" firms, 71 became active, 31 likely active, 135 likely closed and 5 closed; 246 stay unknown.
+- All 34 firms the telecoms regulator lists as not operating stay likely closed.
+- Closures found: Dash (2023 shutdown), Redbird, Float, BusyInternet and Tigo Ghana (merged into AirtelTigo). Zeepay's e-money licence was revoked in July 2026; it is coded likely closed, not closed.
+
+**Evidence checks.**
+- The search cap ran out in the first wave, and some researchers coded unsearched firms "no". Those firms were recoded "not searched" and re-run (48 firms in two re-run batches). In the final file every firm has at least one search.
+- Harmonisation changed 64 codes (D-043): 50 unknown → likely closed (dead or parked site, no activity since 2023), 10 active → likely active (dates from upload folders only), 1 likely closed → unknown (dead Google business.site page), plus 3 manual overrides.
+- A second-reader check of 40 random cited URLs from found firms (seed 11) fetched all 40 and found the firm's name on all 40.
+- 19 pairs of possible duplicate firms are flagged for review (D-044), for example SMSGH and Hubtel, Vodafone and Telecel, and AppsNmobile listed twice. The list size of 1,004 will fall slightly once they are resolved.
+
+**Reading.**
+- The frame is sound where it rests on curated sources (88% found) and weakest for firms included only because their name looks technical (35% found).
+- Most Ghanaian STEM firms in the frame are small service firms with no public funding: only about 1 in 11 has any funding record. Funded firms are concentrated among the source-list startups and the large IFC-financed companies.
+- About a fifth of the list (187 firms) looks closed or dormant: a dead site with no activity since 2023, or the regulator lists them as not operating. Survival analysis should treat "likely closed" as a signal, not a confirmed exit.
+- Codes rest on single researchers. Judgement calls (mixed-activity firms, distributors, clinics) are recorded in `notes`, and a second coder on a sample would be needed before these codes are used as outcomes.
+
 ## 8. Limits to state (guide Section 11, plus this pilot)
 
 - Gender is inferred and binary. Error rates are unknown until validation and are likely higher for African names. Nigeria fails the 20% coverage rule.
