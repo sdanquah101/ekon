@@ -7,3 +7,5 @@ clean/authorships.parquet
 clean/gender_lookup.parquet
 __pycache__/
 coded/I_candidates/
+clean/frame_overture.parquet
+clean/stem_firm_frame.parquet

@@ -37,3 +37,21 @@ def amount_usd(t):
     return v * {"k": 1e3, "m": 1e6, "million": 1e6, "bn": 1e9, "billion": 1e9}.get(u, 1)
 
 
+
+
+# firm-name extraction from headlines (same rules as 18_startup_lists.py)
+PREFIX = re.compile(r"^(?:Nigeria-founded|Tanzania-founded|Tunisia-born|Ivory Coast-based|DRC-based|SA-based|Africa-focused|Pan-African|"
+                    r"[A-Z][\w’']*(?:\s[A-Z][\w’']*)?(?:'s|’s)|SA|Ivory Coast(?:'s|’s)?|[A-Z][a-z]+(?:an|ian|ese|n))\s", re.U)
+DESCR = re.compile(r"^(?:(?:[\w&/-]+\s){0,5}?(?:startup|start-up|platform|marketplace|company|fintech|manager|app|"
+                   r"insurtech|provider|tech))\s+", re.I)
+VERB = re.compile(r"\s(?:raises?|secures?|closes?|bags?|lands?|nets?|announces?|tops up|receives?|gets?|wins?)\b", re.I)
+
+
+def firm_from_title(t):
+    s = PREFIX.sub("", t, count=1)
+    for _ in range(2):  # "fintech startup Kwara" -> "startup Kwara" -> "Kwara"
+        s = DESCR.sub("", s, count=1)
+    m = VERB.search(s)
+    return s[:m.start()].strip(" ,") if m else ""
+
+
