@@ -88,10 +88,10 @@ def builder_ratio():
         ax.axvline(1, color=TEXT2, lw=1)
         ax.set_title(fg, fontsize=10, loc="left")
         ax.set_yticks(range(len(COUNTRIES)), [NAMES[c] for c in COUNTRIES])
-        ax.invert_yaxis()
         ax.grid(axis="x", color=GRID)
         ax.tick_params(length=0)
         ax.set_xlabel("Builder ratio")
+    axes[0].invert_yaxis()  # shared y: invert once
     h = [plt.Line2D([], [], color=SLOT[0], marker="o", ls="", label="First author, all authors"),
          plt.Line2D([], [], color=SLOT[1], marker="o", ls="", label="Last author, all authors"),
          plt.Line2D([], [], color=TEXT2, marker="|", ls="", ms=9, mew=1.6, label="Same, local authors only")]

@@ -1,0 +1,136 @@
+# Frontier builders study: open-data results (pilot)
+
+30 November 2026. Scripts in `scripts/`, tables in `outputs/tables/`, figures in `outputs/figures/`. Decisions are numbered D-001 to D-014 in `decisions_log.md`.
+
+> **Status: provisional and exploratory.** Gender has not been hand-validated (D-013), and the plan has not been pre-registered (`preregistration_draft.md`). Treat every number below as a pilot estimate.
+>
+> **Gender is inferred and binary.** It records how a first name is usually gendered (WGND 2.0, threshold 0.90), not how a person identifies. Initials-only names are excluded.
+
+## 1. What was done
+
+| Workstream | Done | Not done, and why |
+|---|---|---|
+| A Authorship gradient | 7 countries (GH, NG, KE, RW, ZA; comparators PT, CL), 2010-2025, 15 fields, 839,877 papers after exclusions, 4.56 million author-paper rows | — |
+| B Frontier | Two definitions: top 10% of a within-field, within-year citation percentile; Nature Index + CORE A* venues | SciSciNet novelty scores (D-008). Citation impact is **not** novelty |
+| C Inventors | — | PatentsView needs a USPTO API key (D-012) |
+| D AI authorship | Light: OpenAlex "Artificial Intelligence" subfield vs rest of computer science | Venue-based ML and African-meeting dataset (D-014) |
+| E Baselines | UNESCO UIS and World Bank series for all 7 countries | Kenya and Nigeria have no STEM-graduate series; Ghana has researcher shares for 2010 and 2015 only |
+| F-K Constructed data, survey, programme records | Codebook values and blank coding sheets (`coded/templates/`), kappa script | Need human coders, ethics approval and fieldwork |
+| Gender validation | 300-name samples per African country drawn | Hand-checking against public self-description |
+
+So this pilot speaks to **Q1, Q2 and Q4**. Q3, Q5, Q6 and Q7 need the constructed datasets.
+
+## 2. Data quality first
+
+Share of author rows coded "unknown" (guide limit: about 20%).
+
+| Country | Local authors | Foreign co-authors |
+|---|---|---|
+| Ghana | 13% | 23% |
+| Nigeria | **38%** | 33% |
+| Kenya | 19% | 21% |
+| Rwanda | **27%** | 23% |
+| South Africa | **27%** | 25% |
+| Portugal | 10% | 21% |
+| Chile | 12% | 29% |
+
+- **Nigeria's results are flagged unreliable.** 15% of Nigerian local authors appear with initials only, and many Yoruba, Igbo and Hausa names are missing from WGND or are unisex. The unknown bounds for Nigeria run from 15% to 52% women among all authors.
+- Rwanda and South Africa also exceed 20% for local authors. Rwanda is small enough to hand-code its unknowns (about 2,700 local author rows).
+- WGND's country-specific file covers only about 1,500 names for each African study country. Most assignments therefore come from its language-expansion and global no-conflict files (D-004). Re-running with country-specific matches only gives the same direction for every result (`rob_country_specific_names_only.csv`).
+- The 0.80 and 0.95 thresholds change shares by less than 0.2 points. That is not reassurance: the fallback files give probabilities of exactly 0 or 1, so the threshold barely bites. Only the hand-validation can show how accurate the coding is.
+
+## 3. Q1: Does women's share fall from participation to leadership?
+
+Women's share by step, all fields, 2010-2025 (`q1_gradient_country.csv`). Builder ratio in brackets: share at the step ÷ share of all authors.
+
+| Country | All authors | First authors | Last (senior) authors | Corresponding |
+|---|---|---|---|---|
+| Ghana | 22.0% | 19.6% (0.89) | 18.0% (0.82) | 16.9% (0.77) |
+| Nigeria ⚠ | 24.4% | 23.2% (0.95) | 22.5% (0.92) | 20.5% (0.84) |
+| Kenya | 30.1% | 33.6% (1.12) | 23.7% (0.79) | 29.8% (0.99) |
+| Rwanda | 28.3% | 27.7% (0.98) | 23.4% (0.83) | 24.5% (0.87) |
+| South Africa | 29.0% | 33.6% (1.16) | 24.3% (0.84) | 27.5% (0.95) |
+| Portugal | 36.5% | 44.7% (1.22) | 33.2% (0.91) | 38.3% (1.05) |
+| Chile | 26.9% | 35.0% (1.30) | 25.0% (0.93) | 23.8% (0.89) |
+
+Every share has a 95% interval narrower than ±1 point, except Rwanda (about ±1.7 points).
+
+**Findings**
+
+1. **The senior step falls everywhere.** Women's share of last authorship is below their share of all authorship in all seven countries, in every field group, under both alphabetical rules, with local authors only, and with country-specific names only. Adjusted odds of being last author for women vs men (field, year, team size, career-age proxy and institution controls; `q1_q2_logit_lead.csv`) range from 0.72 (Chile) and 0.76 (Portugal) through 0.79-0.84 (Kenya, Rwanda, South Africa) to 0.93-0.94 (Nigeria, Ghana). All are below 1 at p < 0.01. Pooled across the five African countries: 0.85 (95% CI 0.84-0.87).
+2. **The first-author step does not fall, except in Ghana and Nigeria.** Women are over-represented as first authors in Kenya, South Africa, Portugal and Chile (adjusted odds 1.19-1.43). This is the familiar pattern of women clustered in junior lead-author positions. **This cuts against the hypothesis as written** ("share declines at each step"): the gradient is not monotonic. It falls at the senior and corresponding steps, not at the first step. Under the guide's own definition, "builder = first or senior author", the answer depends on which position is taken as leadership.
+3. **Ghana is the one country with a clean monotonic decline** (22.0 → 19.6 → 18.0 → 16.9%) and the lowest participation. Among local Ghanaian authors only, the shares are 17.0%, 16.7%, 15.4% and 13.2%.
+4. **Field groups** (`fig1_builder_gradient_by_field.png`): women's shares are lowest in engineering and computer science in every country (Ghana: 14% of engineering authors, 18% in computer science). The fall from first to last author is steepest in the life and physical sciences, where women's participation is highest.
+5. **Teams** (`q1_team_measures.csv`): all-women teams are rare everywhere: 0.7-1.4% of fully coded multi-author papers in Ghana and 0.9-8.1% elsewhere. The share of papers with any woman on the team is far above the share with a woman as lead author. For example, in Ghanaian engineering 37% of papers have a woman on the team but 14% have a woman as first author.
+6. **Trend** (`q1_gradient_country_year.csv`): the senior-author ratio is broadly flat from 2010 to 2025 in Ghana (0.81 → 0.88), Nigeria, South Africa and Chile, and rises in Kenya (0.67 → 0.82) and Portugal (0.88 → 0.97).
+
+**Local vs foreign authors.** Restricting to authors affiliated in the country lowers Ghana's and Rwanda's shares by 4-5 points at every step, because foreign co-authors on those papers include more women than the local authors do. The senior-author ratio stays below 1 (`rob_local_only_country.csv`).
+
+## 4. Q2: Is the gap larger at the frontier?
+
+Local authors, score frontier (top 10% within country × field × year; `q2_frontier_country_local.csv`).
+
+| Country | First authors outside → inside the frontier | Last authors outside → inside the frontier |
+|---|---|---|
+| Ghana | 16.9 → 13.7% | 15.4 → 15.7% |
+| Nigeria ⚠ | 23.2 → 20.8% | 23.4 → 21.6% |
+| Kenya | 32.7 → 25.8% | 23.1 → 23.0% |
+| Rwanda | 23.8 → 22.5% | 20.0 → 17.9% (small n) |
+| South Africa | 33.8 → 30.2% | 25.0 → 21.5% |
+| Portugal | 47.4 → 45.0% | 36.6 → 32.6% |
+| Chile | 33.8 → 34.2% | 24.9 → 22.7% |
+
+**Findings**
+
+1. **The direction supports the hypothesis, but the effect is modest.** Among local authors, women hold a smaller share of lead or senior positions on top-decile papers in 6 of 7 countries for first authors and 5 of 7 for last authors. The gaps are mostly 2-7 points. Women's share of all local authors is also lower on frontier papers, by 0.1 (Ghana) to 2.8 (Portugal) points.
+2. **The drop sits in the top decile only** (`fig3_frontier_deciles.png`). Across deciles 1-9 the shares are flat; they fall at decile 10, most clearly in Portugal, South Africa, Kenya and Chile. This is a "top-of-the-distribution" effect, not a steady gradient with impact.
+3. **Adjusted interaction** (`q1_q2_logit_lead.csv`, all authors): the female × frontier term for last authorship is below 1 and significant in Nigeria (0.92), South Africa (0.94), Portugal (0.92) and Chile (0.91). It is not significant in Ghana, Kenya or Rwanda. For first authorship it is significantly below 1 in Kenya (0.79), South Africa, Portugal and the African pool (0.89).
+4. **The venue definition behaves differently in Africa.** With all authors counted, Ghanaian and Kenyan women's shares are *higher* on Nature Index and CORE A* papers. Those papers are mostly international collaborations. With local authors only, Ghana's venue-frontier counts are too small to read (84 first authors, 73 last authors). The venue list is also thin for engineering and computer science. Treat the venue results as unreliable for African countries.
+5. **Caveat:** citation rank measures visibility and network position as well as novelty. If women's papers are cited less for the same work, this definition builds the gap into the frontier. A novelty score (SciSciNet or similar) is still needed before Q2 can be answered as posed.
+
+## 5. Q4: Do headcount figures predict women's share of builders?
+
+The guide calls this "the direct test of numbers versus impact". **The results cut against the hypothesis, and per the guide the paper should say so.**
+
+1. **Within the publication data, participation predicts builder share almost perfectly.** Across 83 country × field cells (2015-2025, local authors, cells with at least 30 first and last authors), the correlation between women's share of all authors and their share of first authors is r = 0.97; for last authors it is r = 0.96 (`q4_correlations.csv`, right panel of `fig4_participation_vs_builders.png`). The slope for last authors is 0.84: each extra point of participation brings about 0.84 points of senior authorship. That is a consistent discount, not a disconnection. With country and year fixed effects, the within-country slope for last authors is 0.42 (SE 0.09).
+   *Caveat:* both sides come from the same name coding, so a shared coding error inflates this correlation.
+2. **Against independent UNESCO figures the link is weaker.** Women's share of researchers (latest year) correlates with women's share of local first authors at r = 0.77 (p = 0.04) and with last authors at r = 0.59 (p = 0.16; Spearman 0.82), with n = 7 countries. In the country-year panel with fixed effects, the UNESCO share does not predict first-author share (0.17 points per point, p = 0.53, 51 country-years). The outliers are informative: **Kenya and South Africa report 45-48% women researchers but only 23-25% of senior authors** (fig. 4, middle panel). The STEM-graduate series does not predict builder share (r ≈ 0.4, n = 5).
+3. **Decomposition, 2010-12 to 2023-25** (`q4_decomposition.csv`): where women's first-author share grew, almost all of the growth came from higher participation, not better access to lead roles.
+   - Ghana: +2.6 points, of which +2.4 from participation.
+   - Kenya: +7.3, of which +6.1.
+   - South Africa: +4.2, of which +4.1.
+   - Chile: +3.8, of which +3.5.
+   - In Portugal, participation rose while access fell, leaving the first-author share flat.
+   - Rwanda's early-period numbers are too small to read.
+
+**Reading for the paper.** Numbers matter: where women are a larger share of authors, they are a larger share of lead and senior authors, almost one for one. This matches the systematic review's finding that builders come from the same pool. But there is a persistent discount at the senior step (about 0.8-0.9 of presence) that more numbers have not closed over 15 years. National researcher headcounts can also be well above the share of women leading publishable technical work (Kenya, South Africa). Both points should be reported, with equal weight.
+
+## 6. AI (Workstream D, light version)
+
+Among local authors, women's share in AI vs other computer science (`d_ai_vs_cs_local.csv`):
+
+- Ghana: 17.8% vs 13.0%
+- Kenya: 18.0% vs 23.1%
+- Nigeria: 25.1% vs 23.3%
+- South Africa: 28.1% vs 27.2%
+- Rwanda: 22% vs 26%, with 109 AI author rows
+
+There is no consistent AI penalty relative to the rest of computer science. Position steps for AI are small, and are excluded in South Africa, Portugal and Chile where computer science author lists are alphabetical.
+
+## 7. Limits to state (guide Section 11, plus this pilot)
+
+- Gender is inferred and binary. Error rates are unknown until validation and are likely higher for African names. Nigeria fails the 20% coverage rule.
+- Position is a proxy for leadership. First-author conventions differ by field and country: computer science in Chile, South Africa and Portugal, and mathematics and physics in most countries, list authors alphabetically and were excluded from position steps.
+- Publications under-count African technical building. Patents were not analysed.
+- Citation percentile is a proxy for frontier work, not novelty. The venue list is current-year and thin for engineering and computing.
+- The career-age control is a proxy, left-censored at 2010.
+- OpenAlex is a live index; the extraction date is in `download_log.md`.
+- Description is not cause.
+
+## 8. Next steps, in the guide's order
+
+1. **Hand-check the gender samples** (`coded/gender_validation_*.csv`, 300 per African country), then run `08_validation_accuracy.py`. Stop and revise if accuracy for women is below about 90%. For Nigeria, also hand-code a sample of unknowns, or use a name source built for Nigerian names.
+2. **Deposit the pre-registration**, then re-run 01-06 as the confirmatory analysis.
+3. **Get a USPTO Open Data Portal key** for Workstream C. Register on Lens.org for African patent filings.
+4. **Workstream F for Ghana and the indicator audit (I)**: templates are ready; both need two coders and kappa ≥ 0.70 (`09_kappa.py`).
+5. **For Q2**, add a novelty or disruption score before writing up the frontier result.

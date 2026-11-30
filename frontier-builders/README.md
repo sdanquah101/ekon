@@ -25,6 +25,7 @@ python -I scripts/03_participation_baselines.py
 python -I scripts/04_venue_lists.py
 python -I scripts/05_build_analysis_file.py
 python -I scripts/06_analysis.py
+python -I scripts/06b_q2_local.py           # Q2 for local authors only
 python -I scripts/07_validation_sample.py     # then hand-check coded/gender_validation_*.csv
 python -I scripts/08_validation_accuracy.py
 python -I scripts/10_figures.py
