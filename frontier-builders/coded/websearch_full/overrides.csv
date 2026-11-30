@@ -1,3 +1,4 @@
 firm_id,field,value,reason
 F022467,status,unknown,"site redirects to a bare IP address; not clearly dead (researcher flag, batch 05)"
 F014089,funding_found,no,"funders inferred only from logo image filenames on its site (researcher flag, batch 23)"
+N000517,funders,individual investor,"no description of private individuals (personal-data rule)"
